@@ -1,0 +1,88 @@
+{
+  "onset": {
+    "Description": "start of the trial epoch in the concatenated run (each epoch = release time -0.2..5.0 s around stimulus onset)",
+    "Units": "s"
+  },
+  "stimulus_onset": {
+    "Description": "stimulus onset (epoch time 0) in the run",
+    "Units": "s"
+  },
+  "stimulus": {
+    "Description": "statement shown (release trialinfo.wlist); autobiographical statements withheld for privacy"
+  },
+  "block": {
+    "Description": "recording block, renumbered (release block = clinical recording file name, withheld)"
+  },
+  "bad_epochs": {
+    "Description": "release trialinfo.bad_epochs"
+  },
+  "trial": {
+    "Description": "trial number (release trialinfo row)"
+  },
+  "condNames": {
+    "Description": "release trialinfo.condNames"
+  },
+  "conds_math_memory": {
+    "Description": "release trialinfo.conds_math_memory"
+  },
+  "keys": {
+    "Description": "release trialinfo.keys"
+  },
+  "RT": {
+    "Description": "release trialinfo.RT"
+  },
+  "isCalc": {
+    "Description": "release trialinfo.isCalc"
+  },
+  "Operand1": {
+    "Description": "release trialinfo.Operand1"
+  },
+  "Operand2": {
+    "Description": "release trialinfo.Operand2"
+  },
+  "Operator": {
+    "Description": "release trialinfo.Operator"
+  },
+  "CorrectResult": {
+    "Description": "release trialinfo.CorrectResult"
+  },
+  "PresResult": {
+    "Description": "release trialinfo.PresResult"
+  },
+  "Deviant": {
+    "Description": "release trialinfo.Deviant"
+  },
+  "AbsDeviant": {
+    "Description": "release trialinfo.AbsDeviant"
+  },
+  "Accuracy": {
+    "Description": "release trialinfo.Accuracy"
+  },
+  "allonsets": {
+    "Description": "release trialinfo.allonsets"
+  },
+  "nstim": {
+    "Description": "release trialinfo.nstim"
+  },
+  "RT_lock": {
+    "Description": "release trialinfo.RT_lock"
+  },
+  "correctness": {
+    "Description": "release trialinfo.correctness"
+  },
+  "decadeCross": {
+    "Description": "release trialinfo.decadeCross"
+  },
+  "ls_sl": {
+    "Description": "release trialinfo.ls_sl"
+  },
+  "decadeCross_str": {
+    "Description": "release trialinfo.decadeCross_str"
+  },
+  "ls_sl_str": {
+    "Description": "release trialinfo.ls_sl_str"
+  },
+  "spike_hfb": {
+    "Description": "release trialinfo.spike_hfb"
+  }
+}

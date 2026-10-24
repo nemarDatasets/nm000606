@@ -1,0 +1,12 @@
+[
+{
+"stem": "sub-01_task-mmr_acq-hfb_ieeg",
+"n_trials": 226,
+"n_channels": 170,
+"n_samples": 587826,
+"sfreq": 500.0,
+"dur_s": 1175.652,
+"roundtrip": true,
+"mne_ok": true
+}
+]

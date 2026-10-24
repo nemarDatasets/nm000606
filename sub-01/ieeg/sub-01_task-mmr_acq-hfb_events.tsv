@@ -1,0 +1,227 @@
+onset	duration	trial_type	trial	stimulus_onset	stimulus	block	condNames	conds_math_memory	keys	RT	isCalc	Operand1	Operand2	Operator	CorrectResult	PresResult	Deviant	AbsDeviant	Accuracy	allonsets	nstim	RT_lock	bad_epochs	correctness	decadeCross	ls_sl	decadeCross_str	ls_sl_str	spike_hfb
+0.0	5.202	fact	1	0.2	Diet coke contains no sugar	block1	fact	memory	2	8.790837	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	11.461	1	20.251837	0	no math	n/a	n/a	n/a	n/a	False
+5.202	5.202	math	2	5.402	59+7=66	block1	math	math	1	1.744156	1	59	7	1	66	66	0	0	1	20.992	1	22.736156	1	correct	2	2	cross_decade	ls	False
+10.404	5.202	autobio	3	10.604	[withheld: autobiographical statement]	block1	autobio	memory	1	1.383768	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	23.408	1	24.791768	1	no math	n/a	n/a	n/a	n/a	False
+15.606	5.202	rest	4	15.806	+	block1	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	25.481864	1	n/a	1	no math	n/a	n/a	n/a	n/a	False
+20.808	5.202	autobio	5	21.008	[withheld: autobiographical statement]	block1	autobio	memory	1	1.315497	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	30.525	1	31.840497	1	no math	n/a	n/a	n/a	n/a	False
+26.01	5.202	autobio	6	26.21	[withheld: autobiographical statement]	block1	autobio	memory	1	1.451555	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	32.525	1	33.976555	0	no math	n/a	n/a	n/a	n/a	False
+31.212	5.202	math	7	31.412	47+8=55	block1	math	math	2	1.598163	1	47	8	1	55	55	0	0	0	34.658	1	36.256163	0	correct	2	2	cross_decade	ls	False
+36.414	5.202	math	8	36.614	9+23=32	block1	math	math	1	2.552904	1	9	23	1	32	32	0	0	1	37.007	1	39.559904	0	correct	2	1	cross_decade	sl	False
+41.616	5.202	fact	9	41.816	Cardiologists study the heart	block1	fact	memory	1	1.655873	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	40.24	1	41.895873	1	no math	n/a	n/a	n/a	n/a	False
+46.818	5.202	fact	10	47.018	Lemons are blue	block1	fact	memory	2	1.07435	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	42.574	1	43.64835	1	no math	n/a	n/a	n/a	n/a	False
+52.02	5.202	fact	11	52.22	Pomegranates have seeds	block1	fact	memory	1	1.332884	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	44.323	1	45.655884	0	no math	n/a	n/a	n/a	n/a	False
+57.222	5.202	autobio	12	57.422	[withheld: autobiographical statement]	block1	autobio	memory	1	1.692367	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	46.34	1	48.032367	0	no math	n/a	n/a	n/a	n/a	False
+62.424	5.202	rest	13	62.624	+	block1	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	48.722463	1	n/a	1	no math	n/a	n/a	n/a	n/a	False
+67.626	5.202	fact	14	67.826	John F Kennedy was assassinated	block1	fact	memory	1	1.36495	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	53.739	1	55.10395	0	no math	n/a	n/a	n/a	n/a	False
+72.828	5.202	autobio	15	73.028	[withheld: autobiographical statement]	block1	autobio	memory	2	1.139226	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	55.789	1	56.928226	0	no math	n/a	n/a	n/a	n/a	False
+78.03	5.202	math	16	78.23	45+9=54	block1	math	math	1	1.658384	1	45	9	1	54	54	0	0	1	57.606	1	59.264384	1	correct	2	2	cross_decade	ls	False
+83.232	5.202	autobio	17	83.432	[withheld: autobiographical statement]	block1	autobio	memory	2	2.885508	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	59.938	1	62.823508	0	no math	n/a	n/a	n/a	n/a	False
+88.434	5.202	autobio	18	88.634	[withheld: autobiographical statement]	block1	autobio	memory	2	1.623107	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	63.505	1	65.128107	0	no math	n/a	n/a	n/a	n/a	False
+93.636	5.202	rest	19	93.836	+	block1	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	65.818203	1	n/a	0	no math	n/a	n/a	n/a	n/a	False
+98.838	5.202	fact	20	99.038	California borders the Pacific Ocean	block1	fact	memory	1	2.658395	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	70.838	1	73.496395	1	no math	n/a	n/a	n/a	n/a	False
+104.04	5.202	rest	21	104.24	+	block1	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	74.186491	1	n/a	0	no math	n/a	n/a	n/a	n/a	False
+109.242	5.202	math	22	109.442	9+23=34	block1	math	math	2	2.0114	1	9	23	1	32	34	-2	2	1	79.221	1	81.2324	0	incorrect	2	1	cross_decade	sl	False
+114.444	5.202	autobio	23	114.644	[withheld: autobiographical statement]	block1	autobio	memory	2	1.160677	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	81.903	1	83.063677	0	no math	n/a	n/a	n/a	n/a	False
+119.646	5.202	math	24	119.846	28+6=36	block1	math	math	2	1.967647	1	28	6	1	34	36	-2	2	1	83.736	1	85.703647	0	incorrect	2	2	cross_decade	ls	False
+124.848	5.202	autobio	25	125.048	[withheld: autobiographical statement]	block1	autobio	memory	1	1.445372	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	86.387	1	87.832372	1	no math	n/a	n/a	n/a	n/a	False
+130.05	5.202	rest	26	130.25	+	block1	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	88.522468	1	n/a	1	no math	n/a	n/a	n/a	n/a	False
+135.252	5.202	autobio	27	135.452	[withheld: autobiographical statement]	block1	autobio	memory	1	1.99956	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	93.552	1	95.55156	0	no math	n/a	n/a	n/a	n/a	False
+140.454	5.202	math	28	140.654	78+2=80	block1	math	math	1	1.308089	1	78	2	1	80	80	0	0	1	96.236	1	97.544089	0	correct	2	2	cross_decade	ls	False
+145.656	5.202	autobio	29	145.856	[withheld: autobiographical statement]	block1	autobio	memory	2	1.997465	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	98.218	1	100.215465	0	no math	n/a	n/a	n/a	n/a	False
+150.858	5.202	fact	30	151.058	Sushi is a type of Japanese food	block1	fact	memory	1	3.889662	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	100.918	1	104.807662	0	no math	n/a	n/a	n/a	n/a	False
+156.06	5.202	rest	31	156.26	+	block1	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	105.497758	1	n/a	1	no math	n/a	n/a	n/a	n/a	False
+161.262	5.202	math	32	161.462	20+4=24	block1	math	math	1	2.314511	1	20	4	1	24	24	0	0	1	110.517	1	112.831511	0	correct	1	2	no_cross_decade	ls	False
+166.464	5.202	rest	33	166.664	+	block1	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	113.521607	1	n/a	1	no math	n/a	n/a	n/a	n/a	False
+171.666	5.202	math	34	171.866	2+60=62	block1	math	math	1	1.656724	1	2	60	1	62	62	0	0	1	118.567	1	120.223724	0	correct	1	1	no_cross_decade	sl	False
+176.868	5.202	rest	35	177.068	+	block1	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	120.91382	1	n/a	1	no math	n/a	n/a	n/a	n/a	False
+182.07	5.202	math	36	182.27	1+41=42	block1	math	math	1	1.610496	1	1	41	1	42	42	0	0	1	125.949	1	127.559496	0	correct	1	1	no_cross_decade	sl	False
+187.272	5.202	autobio	37	187.472	[withheld: autobiographical statement]	block1	autobio	memory	2	1.806726	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	128.233	1	130.039726	1	no math	n/a	n/a	n/a	n/a	False
+192.474	5.202	math	38	192.674	51+6=57	block1	math	math	1	1.715591	1	51	6	1	57	57	0	0	1	130.732	1	132.447591	0	correct	1	2	no_cross_decade	ls	False
+197.676	5.202	math	39	197.876	6+39=47	block1	math	math	2	1.899867	1	6	39	1	45	47	-2	2	1	133.132	1	135.031867	1	incorrect	2	1	cross_decade	sl	False
+202.878	5.202	autobio	40	203.078	[withheld: autobiographical statement]	block1	autobio	memory	1	1.140222	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	135.716	1	136.856222	1	no math	n/a	n/a	n/a	n/a	False
+208.08	5.202	autobio	41	208.28	[withheld: autobiographical statement]	block1	autobio	memory	2	1.356361	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	137.531	1	138.887361	1	no math	n/a	n/a	n/a	n/a	False
+213.282	5.202	math	42	213.482	81+5=92	block1	math	math	2	2.098385	1	81	5	1	86	92	-6	6	1	139.581	1	141.679385	0	incorrect	1	2	no_cross_decade	ls	False
+218.484	5.202	math	43	218.684	38+6=42	block1	math	math	2	2.594618	1	38	6	1	44	42	2	2	1	142.365	1	144.959618	0	incorrect	2	2	cross_decade	ls	False
+223.686	5.202	autobio	44	223.886	[withheld: autobiographical statement]	block1	autobio	memory	1	1.57703	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	145.631	1	147.20803	0	no math	n/a	n/a	n/a	n/a	False
+228.888	5.202	math	45	229.088	8+65=74	block1	math	math	2	3.287179	1	8	65	1	73	74	-1	1	1	147.881	1	151.168179	0	incorrect	2	1	cross_decade	sl	False
+234.09	5.202	rest	46	234.29	+	block1	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	151.858275	1	n/a	0	no math	n/a	n/a	n/a	n/a	False
+239.292	5.202	autobio	47	239.492	[withheld: autobiographical statement]	block1	autobio	memory	2	3.630985	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	156.897	1	160.527985	0	no math	n/a	n/a	n/a	n/a	False
+244.494	5.202	math	48	244.694	81+5=86	block1	math	math	1	1.298973	1	81	5	1	86	86	0	0	1	161.213	1	162.511973	0	correct	1	2	no_cross_decade	ls	False
+249.696	5.202	math	49	249.896	54+4=65	block1	math	math	2	1.763181	1	54	4	1	58	65	-7	7	1	163.196	1	164.959181	1	incorrect	1	2	no_cross_decade	ls	False
+254.898	5.202	math	50	255.098	7+43=63	block1	math	math	1	2.482002	1	7	43	1	50	63	-13	13	0	165.646	1	168.128002	0	incorrect	2	1	cross_decade	sl	False
+260.1	5.202	rest	51	260.3	+	block1	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	168.818098	1	n/a	0	no math	n/a	n/a	n/a	n/a	False
+265.302	5.202	autobio	52	265.502	[withheld: autobiographical statement]	block1	autobio	memory	2	1.089265	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	173.862	1	174.951265	0	no math	n/a	n/a	n/a	n/a	False
+270.504	5.202	fact	53	270.704	The Giants are a basketball team	block1	fact	memory	2	1.531491	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	175.628	1	177.159491	0	no math	n/a	n/a	n/a	n/a	False
+275.706	5.202	autobio	54	275.906	[withheld: autobiographical statement]	block1	autobio	memory	1	1.522348	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	177.861	1	179.383348	0	no math	n/a	n/a	n/a	n/a	False
+280.908	5.202	fact	55	281.108	Wet wood is flammable	block1	fact	memory	2	2.777333	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	180.078	1	182.855333	1	no math	n/a	n/a	n/a	n/a	False
+286.11	5.202	autobio	56	286.31	[withheld: autobiographical statement]	block1	autobio	memory	2	1.807515	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	183.544	1	185.351515	0	no math	n/a	n/a	n/a	n/a	False
+291.312	5.202	fact	57	291.512	Spain is a country in Europe	block1	fact	memory	1	1.435717	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	186.044	1	187.479717	1	no math	n/a	n/a	n/a	n/a	False
+296.514	5.202	math	58	296.714	26+7=33	block1	math	math	1	2.622569	1	26	7	1	33	33	0	0	1	188.161	1	190.783569	0	correct	2	2	cross_decade	ls	False
+301.716	5.202	math	59	301.916	51+6=71	block1	math	math	2	1.539374	1	51	6	1	57	71	-14	14	1	191.46	1	192.999374	0	incorrect	1	2	no_cross_decade	ls	False
+306.918	5.202	autobio	60	307.118	[withheld: autobiographical statement]	block1	autobio	memory	1	1.818347	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	193.693	1	195.511347	0	no math	n/a	n/a	n/a	n/a	False
+312.12	5.202	autobio	61	312.32	[withheld: autobiographical statement]	block1	autobio	memory	1	2.606562	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	196.193	1	198.799562	0	no math	n/a	n/a	n/a	n/a	False
+317.322	5.202	autobio	62	317.522	[withheld: autobiographical statement]	block1	autobio	memory	1	3.09864	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	199.493	1	202.59164	0	no math	n/a	n/a	n/a	n/a	False
+322.524	5.202	math	63	322.724	5+87=93	block1	math	math	2	3.771088	1	5	87	1	92	93	-1	1	1	203.292	1	207.063088	0	incorrect	2	1	cross_decade	sl	False
+327.726	5.202	math	64	327.926	38+6=44	block1	math	math	1	1.968762	1	38	6	1	44	44	0	0	1	207.743	1	209.711762	1	correct	2	2	cross_decade	ls	False
+332.928	5.202	fact	65	333.128	Monet was a painter	block1	fact	memory	1	3.031083	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	210.408	1	213.439083	0	no math	n/a	n/a	n/a	n/a	False
+338.13	5.202	autobio	66	338.33	[withheld: autobiographical statement]	block1	autobio	memory	2	1.362074	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	214.141	1	215.503074	0	no math	n/a	n/a	n/a	n/a	False
+343.332	5.202	math	67	343.532	20+4=17	block1	math	math	2	1.879557	1	20	4	1	24	17	7	7	1	216.192	1	218.071557	0	incorrect	1	2	no_cross_decade	ls	False
+348.534	5.202	math	68	348.734	8+65=73	block1	math	math	1	2.225718	1	8	65	1	73	73	0	0	1	218.758	1	220.983718	0	correct	2	1	cross_decade	sl	False
+353.736	5.202	math	69	353.936	6+39=45	block1	math	math	1	1.909404	1	6	39	1	45	45	0	0	1	221.674	1	223.583404	0	correct	2	1	cross_decade	sl	False
+358.938	5.202	math	70	359.138	61+2=75	block1	math	math	2	1.909092	1	61	2	1	63	75	-12	12	1	224.274	1	226.183092	0	incorrect	1	2	no_cross_decade	ls	False
+364.14	5.202	autobio	71	364.34	[withheld: autobiographical statement]	block1	autobio	memory	2	1.997905	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	226.874	1	228.871905	1	no math	n/a	n/a	n/a	n/a	False
+369.342	5.202	math	72	369.542	45+9=55	block1	math	math	2	2.121922	1	45	9	1	54	55	-1	1	1	229.573	1	231.694922	0	incorrect	2	2	cross_decade	ls	False
+374.544	5.202	math	73	374.744	7+43=50	block1	math	math	1	1.297104	1	7	43	1	50	50	0	0	1	232.39	1	233.687104	0	correct	2	1	cross_decade	sl	False
+379.746	5.202	autobio	74	379.946	[withheld: autobiographical statement]	block1	autobio	memory	2	1.753842	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	234.39	1	236.143842	0	no math	n/a	n/a	n/a	n/a	False
+384.948	5.202	math	75	385.148	26+7=34	block1	math	math	2	3.25608	1	26	7	1	33	34	-1	1	1	236.839	1	240.09508	0	incorrect	2	2	cross_decade	ls	False
+390.15	5.202	autobio	76	390.35	[withheld: autobiographical statement]	block1	autobio	memory	2	1.177801	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	240.79	1	241.967801	0	no math	n/a	n/a	n/a	n/a	False
+395.352	5.202	autobio	77	395.552	[withheld: autobiographical statement]	block1	autobio	memory	1	3.216006	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	242.655	1	245.871006	0	no math	n/a	n/a	n/a	n/a	False
+400.554	5.202	math	78	400.754	59+7=65	block1	math	math	2	2.195497	1	59	7	1	66	65	1	1	1	246.572	1	248.767497	0	incorrect	2	2	cross_decade	ls	False
+405.756	5.202	autobio	79	405.956	[withheld: autobiographical statement]	block1	autobio	memory	2	1.871784	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	249.455	1	251.326784	0	no math	n/a	n/a	n/a	n/a	False
+410.958	5.202	rest	80	411.158	+	block1	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	252.01688	1	n/a	0	no math	n/a	n/a	n/a	n/a	False
+416.16	5.202	autobio	81	416.36	[withheld: autobiographical statement]	block1	autobio	memory	1	1.513006	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	257.054	1	258.567006	0	no math	n/a	n/a	n/a	n/a	False
+421.362	5.202	autobio	82	421.562	[withheld: autobiographical statement]	block1	autobio	memory	1	1.336943	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	259.254	1	260.590943	1	no math	n/a	n/a	n/a	n/a	False
+426.564	5.202	autobio	83	426.764	[withheld: autobiographical statement]	block1	autobio	memory	2	2.952088	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	261.287	1	264.239088	0	no math	n/a	n/a	n/a	n/a	False
+431.766	5.202	fact	84	431.966	Elvis Presley was a violinist	block1	fact	memory	2	2.150405	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	264.937	1	267.087405	1	no math	n/a	n/a	n/a	n/a	False
+436.968	5.202	autobio	85	437.168	[withheld: autobiographical statement]	block1	autobio	memory	2	1.708377	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	267.787	1	269.495377	0	no math	n/a	n/a	n/a	n/a	False
+442.17	5.202	math	86	442.37	2+60=72	block1	math	math	2	1.284847	1	2	60	1	62	72	-10	10	1	270.186	1	271.470847	0	incorrect	1	1	no_cross_decade	sl	False
+447.372	5.202	autobio	87	447.572	[withheld: autobiographical statement]	block1	autobio	memory	2	1.06164	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	272.17	1	273.23164	0	no math	n/a	n/a	n/a	n/a	False
+452.574	5.202	math	88	452.774	78+2=65	block1	math	math	2	1.463341	1	78	2	1	80	65	15	15	1	273.92	1	275.383341	1	incorrect	2	2	cross_decade	ls	False
+457.776	5.202	autobio	89	457.976	[withheld: autobiographical statement]	block1	autobio	memory	1	1.921932	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	276.069	1	277.990932	0	no math	n/a	n/a	n/a	n/a	False
+462.978	5.202	fact	90	463.178	San Francisco is the capital of California	block1	fact	memory	2	1.633555	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	278.686	1	280.319555	0	no math	n/a	n/a	n/a	n/a	False
+468.18	5.202	rest	91	468.38	+	block1	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	281.009651	1	n/a	0	no math	n/a	n/a	n/a	n/a	False
+473.382	5.202	math	92	473.582	5+87=92	block1	math	math	1	2.539467	1	5	87	1	92	92	0	0	1	286.052	1	288.591467	0	correct	2	1	cross_decade	sl	False
+478.584	5.202	math	93	478.784	47+8=54	block1	math	math	2	3.074485	1	47	8	1	55	54	1	1	1	289.285	1	292.359485	1	incorrect	2	2	cross_decade	ls	False
+483.786	5.202	autobio	94	483.986	[withheld: autobiographical statement]	block1	autobio	memory	1	1.43578	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	293.051	1	294.48678	0	no math	n/a	n/a	n/a	n/a	False
+488.988	5.202	math	95	489.188	61+2=63	block1	math	math	1	1.647068	1	61	2	1	63	63	0	0	1	295.184	1	296.831068	0	correct	1	2	no_cross_decade	ls	False
+494.19	5.202	fact	96	494.39	Mexicans speak Spanish	block1	fact	memory	1	1.889818	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	297.517	1	299.406818	0	no math	n/a	n/a	n/a	n/a	False
+499.392	5.202	autobio	97	499.592	[withheld: autobiographical statement]	block1	autobio	memory	2	5.634067	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	300.101	1	305.735067	1	no math	n/a	n/a	n/a	n/a	False
+504.594	5.202	fact	98	504.794	Fidel Castro was the leader of Brazil	block1	fact	memory	2	2.109961	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	306.433	1	308.542961	0	no math	n/a	n/a	n/a	n/a	False
+509.796	5.202	math	99	509.996	1+47=50	block1	math	math	2	1.63019	1	1	47	1	48	50	-2	2	1	309.233	1	310.86319	0	incorrect	1	1	no_cross_decade	sl	False
+514.998	5.202	rest	100	515.198	+	block1	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	311.553286	1	n/a	0	no math	n/a	n/a	n/a	n/a	False
+520.2	5.202	math	101	520.4	54+4=58	block1	math	math	1	1.848802	1	54	4	1	58	58	0	0	1	316.582	1	318.430802	0	correct	1	2	no_cross_decade	ls	False
+525.402	5.202	fact	102	525.602	Argentina is a country in Asia	block1	fact	memory	2	1.579044	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	319.132	1	320.711044	0	no math	n/a	n/a	n/a	n/a	False
+530.604	5.202	autobio	103	530.804	[withheld: autobiographical statement]	block1	autobio	memory	2	1.304151	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	321.399	1	322.703151	0	no math	n/a	n/a	n/a	n/a	False
+535.806	5.202	fact	104	536.006	Tofu is made from corn	block1	fact	memory	2	2.464567	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	323.398	1	325.862567	1	no math	n/a	n/a	n/a	n/a	False
+541.008	5.202	math	105	541.208	33+5=32	block1	math	math	2	2.642327	1	33	5	1	38	32	6	6	1	326.565	1	329.207327	0	incorrect	1	2	no_cross_decade	ls	False
+546.21	5.202	rest	106	546.41	+	block1	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	329.897423	1	n/a	0	no math	n/a	n/a	n/a	n/a	False
+551.412	5.202	math	107	551.612	33+5=38	block1	math	math	1	2.108234	1	33	5	1	38	38	0	0	1	334.931	1	337.039234	1	correct	1	2	no_cross_decade	ls	False
+556.614	5.202	math	108	556.814	28+6=34	block1	math	math	1	2.364548	1	28	6	1	34	34	0	0	1	337.73	1	340.094548	0	correct	2	2	cross_decade	ls	False
+561.816	5.202	autobio	109	562.016	[withheld: autobiographical statement]	block1	autobio	memory	1	2.033661	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	340.797	1	342.830661	0	no math	n/a	n/a	n/a	n/a	False
+567.018	5.202	rest	110	567.218	+	block1	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	343.520758	1	n/a	1	no math	n/a	n/a	n/a	n/a	False
+572.22	5.202	autobio	111	572.42	[withheld: autobiographical statement]	block1	autobio	memory	2	2.148179	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	348.563	1	350.711179	0	no math	n/a	n/a	n/a	n/a	False
+577.422	5.202	autobio	112	577.622	[withheld: autobiographical statement]	block1	autobio	memory	2	2.601889	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	351.413	1	354.014889	1	no math	n/a	n/a	n/a	n/a	False
+582.624	5.202	fact	113	582.824	San Diego is north of Los Angeles	block1	fact	memory	2	2.318617	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	354.712	1	357.030617	0	no math	n/a	n/a	n/a	n/a	False
+587.826	5.202	fact	114	588.026	Babe Ruth was a football player	block1	fact	memory	2	1.558227	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	357.729	1	359.287227	0	no math	n/a	n/a	n/a	n/a	False
+593.028	5.202	fact	115	593.228	Germany fought in both World Wars	block2	fact	memory	1	1.980128	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	13.763	1	15.743128	0	no math	n/a	n/a	n/a	n/a	False
+598.23	5.202	math	116	598.43	67+6=73	block2	math	math	1	1.6267	1	67	6	1	73	73	0	0	1	16.495	1	18.1217	1	correct	2	2	cross_decade	ls	False
+603.432	5.202	autobio	117	603.632	[withheld: autobiographical statement]	block2	autobio	memory	1	1.486315	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	18.796	1	20.282315	1	no math	n/a	n/a	n/a	n/a	False
+608.634	5.202	autobio	118	608.834	[withheld: autobiographical statement]	block2	autobio	memory	1	1.888371	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	20.961	1	22.849371	0	no math	n/a	n/a	n/a	n/a	False
+613.836	5.202	rest	119	614.036	+	block2	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	23.538846	1	n/a	0	no math	n/a	n/a	n/a	n/a	False
+619.038	5.202	autobio	120	619.238	[withheld: autobiographical statement]	block2	autobio	memory	1	1.112364	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	28.561	1	29.673364	0	no math	n/a	n/a	n/a	n/a	False
+624.24	5.202	math	121	624.44	44+9=53	block2	math	math	1	2.369956	1	44	9	1	53	53	0	0	1	30.344	1	32.713956	0	correct	2	2	cross_decade	ls	False
+629.442	5.202	math	122	629.642	6+36=42	block2	math	math	1	2.328178	1	6	36	1	42	42	0	0	1	33.394	1	35.722178	0	correct	2	1	cross_decade	sl	False
+634.644	5.202	fact	123	634.844	Cactus plants have thorns	block2	fact	memory	1	2.320115	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	36.394	1	38.714115	1	no math	n/a	n/a	n/a	n/a	False
+639.846	5.202	fact	124	640.046	Tacos are a type of Chinese food	block2	fact	memory	2	1.544717	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	39.393	1	40.937717	1	no math	n/a	n/a	n/a	n/a	False
+645.048	5.202	fact	125	645.248	Giraffes are taller than horses	block2	fact	memory	1	1.464328	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	41.61	1	43.074328	0	no math	n/a	n/a	n/a	n/a	False
+650.25	5.202	autobio	126	650.45	[withheld: autobiographical statement]	block2	autobio	memory	1	0.954716	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	43.743	1	44.697716	1	no math	n/a	n/a	n/a	n/a	False
+655.452	5.202	fact	127	655.652	Texas is south of Minnesota	block2	fact	memory	1	1.489986	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	45.376	1	46.865986	0	no math	n/a	n/a	n/a	n/a	False
+660.654	5.202	rest	128	660.854	+	block2	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	47.55546	1	n/a	1	no math	n/a	n/a	n/a	n/a	False
+665.856	5.202	autobio	129	666.056	[withheld: autobiographical statement]	block2	autobio	memory	2	1.098169	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	52.576	1	53.674169	0	no math	n/a	n/a	n/a	n/a	False
+671.058	5.202	math	130	671.258	56+6=62	block2	math	math	1	1.403393	1	56	6	1	62	62	0	0	1	54.358	1	55.761393	0	correct	2	2	cross_decade	ls	False
+676.26	5.202	autobio	131	676.46	[withheld: autobiographical statement]	block2	autobio	memory	2	1.160166	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	56.442	1	57.602166	0	no math	n/a	n/a	n/a	n/a	False
+681.462	5.202	autobio	132	681.662	[withheld: autobiographical statement]	block2	autobio	memory	1	1.262571	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	58.275	1	59.537571	1	no math	n/a	n/a	n/a	n/a	False
+686.664	5.202	fact	133	686.864	Hillary Clinton ran for President	block2	fact	memory	1	3.39396	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	60.208	1	63.60196	1	no math	n/a	n/a	n/a	n/a	False
+691.866	5.202	rest	134	692.066	+	block2	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	64.291434	1	n/a	0	no math	n/a	n/a	n/a	n/a	False
+697.068	5.202	math	135	697.268	6+36=43	block2	math	math	2	1.542594	1	6	36	1	42	43	-1	1	1	69.307	1	70.849594	1	incorrect	2	1	cross_decade	sl	False
+702.27	5.202	rest	136	702.47	+	block2	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	71.539068	1	n/a	0	no math	n/a	n/a	n/a	n/a	False
+707.472	5.202	autobio	137	707.672	[withheld: autobiographical statement]	block2	autobio	memory	2	1.356339	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	76.573	1	77.929339	1	no math	n/a	n/a	n/a	n/a	False
+712.674	5.202	math	138	712.874	53+9=63	block2	math	math	2	1.666808	1	53	9	1	62	63	-1	1	1	78.607	1	80.273808	1	incorrect	2	2	cross_decade	ls	False
+717.876	5.202	autobio	139	718.076	[withheld: autobiographical statement]	block2	autobio	memory	2	1.42165	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	80.956	1	82.37765	0	no math	n/a	n/a	n/a	n/a	False
+723.078	5.202	autobio	140	723.278	[withheld: autobiographical statement]	block2	autobio	memory	2	1.961217	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	83.073	1	85.034217	0	no math	n/a	n/a	n/a	n/a	False
+728.28	5.202	rest	141	728.48	+	block2	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	85.723691	1	n/a	1	no math	n/a	n/a	n/a	n/a	False
+733.482	5.202	math	142	733.682	6+22=28	block2	math	math	1	1.796982	1	6	22	1	28	28	0	0	1	90.789	1	92.585982	1	correct	1	1	no_cross_decade	sl	False
+738.684	5.202	autobio	143	738.884	[withheld: autobiographical statement]	block2	autobio	memory	2	1.354667	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	93.255	1	94.609667	1	no math	n/a	n/a	n/a	n/a	False
+743.886	5.202	fact	144	744.086	Beef comes from cows	block2	fact	memory	1	1.337003	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	95.289	1	96.626003	1	no math	n/a	n/a	n/a	n/a	False
+749.088	5.202	math	145	749.288	5+63=68	block2	math	math	1	1.624308	1	5	63	1	68	68	0	0	1	97.321	1	98.945308	0	correct	1	1	no_cross_decade	sl	False
+754.29	5.202	rest	146	754.49	+	block2	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	99.634782	1	n/a	0	no math	n/a	n/a	n/a	n/a	False
+759.492	5.202	math	147	759.692	24+2=26	block2	math	math	1	1.466191	1	24	2	1	26	26	0	0	1	104.671	1	106.137191	1	correct	1	2	no_cross_decade	ls	False
+764.694	5.202	rest	148	764.894	+	block2	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	106.826665	1	n/a	1	no math	n/a	n/a	n/a	n/a	False
+769.896	5.202	math	149	770.096	24+5=29	block2	math	math	1	1.547507	1	24	5	1	29	29	0	0	1	111.87	1	113.417507	0	correct	1	2	no_cross_decade	ls	False
+775.098	5.202	rest	150	775.298	+	block2	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	114.106981	1	n/a	1	no math	n/a	n/a	n/a	n/a	False
+780.3	5.202	autobio	151	780.5	[withheld: autobiographical statement]	block2	autobio	memory	2	1.208865	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	119.153	1	120.361865	1	no math	n/a	n/a	n/a	n/a	False
+785.502	5.202	math	152	785.702	8+30=38	block2	math	math	1	1.165101	1	8	30	1	38	38	0	0	1	121.052	1	122.217101	0	correct	1	1	no_cross_decade	sl	False
+790.704	5.202	math	153	790.904	47+9=56	block2	math	math	1	1.450684	1	47	9	1	56	56	0	0	1	122.903	1	124.353684	1	correct	2	2	cross_decade	ls	False
+795.906	5.202	autobio	154	796.106	[withheld: autobiographical statement]	block2	autobio	memory	1	1.254179	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	125.035	1	126.289179	0	no math	n/a	n/a	n/a	n/a	False
+801.108	5.202	autobio	155	801.308	[withheld: autobiographical statement]	block2	autobio	memory	1	0.984319	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	126.985	1	127.969319	1	no math	n/a	n/a	n/a	n/a	False
+806.31	5.202	math	156	806.51	1+18=25	block2	math	math	2	1.156531	1	1	18	1	19	25	-6	6	1	128.669	1	129.825531	1	incorrect	1	1	no_cross_decade	sl	False
+811.512	5.202	math	157	811.712	7+34=42	block2	math	math	2	2.761708	1	7	34	1	41	42	-1	1	1	130.52	1	133.281708	1	incorrect	2	1	cross_decade	sl	False
+816.714	5.202	autobio	158	816.914	[withheld: autobiographical statement]	block2	autobio	memory	2	2.905561	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	133.968	1	136.873561	0	no math	n/a	n/a	n/a	n/a	False
+821.916	5.202	math	159	822.116	9+86=96	block2	math	math	2	3.162159	1	9	86	1	95	96	-1	1	1	137.551	1	140.713159	1	incorrect	2	1	cross_decade	sl	False
+827.118	5.202	autobio	160	827.318	[withheld: autobiographical statement]	block2	autobio	memory	2	2.257706	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	141.384	1	143.641706	0	no math	n/a	n/a	n/a	n/a	False
+832.32	5.202	math	161	832.52	1+18=19	block2	math	math	1	1.052358	1	1	18	1	19	19	0	0	1	144.317	1	145.369358	1	correct	1	1	no_cross_decade	sl	False
+837.522	5.202	math	162	837.722	4+25=32	block2	math	math	2	2.215014	1	4	25	1	29	32	-3	3	1	146.05	1	148.265014	0	incorrect	1	1	no_cross_decade	sl	False
+842.724	5.202	math	163	842.924	11+2=16	block2	math	math	2	1.203633	1	11	2	1	13	16	-3	3	1	148.95	1	150.153633	0	incorrect	1	2	no_cross_decade	ls	False
+847.926	5.202	autobio	164	848.126	[withheld: autobiographical statement]	block2	autobio	memory	2	1.911669	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	150.85	1	152.761669	0	no math	n/a	n/a	n/a	n/a	False
+853.128	5.202	rest	165	853.328	+	block2	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	153.451143	1	n/a	0	no math	n/a	n/a	n/a	n/a	False
+858.33	5.202	autobio	166	858.53	[withheld: autobiographical statement]	block2	autobio	memory	2	0.982866	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	158.483	1	159.465866	1	no math	n/a	n/a	n/a	n/a	False
+863.532	5.202	fact	167	863.732	Ben Franklin was an American president	block2	fact	memory	2	2.955771	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	160.166	1	163.121771	1	no math	n/a	n/a	n/a	n/a	False
+868.734	5.202	autobio	168	868.934	[withheld: autobiographical statement]	block2	autobio	memory	1	1.91357	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	163.816	1	165.72957	0	no math	n/a	n/a	n/a	n/a	False
+873.936	5.202	fact	169	874.136	Strawberries are red	block2	fact	memory	1	1.114374	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	166.415	1	167.529374	0	no math	n/a	n/a	n/a	n/a	False
+879.138	5.202	math	170	879.338	24+7=31	block2	math	math	1	1.745853	1	24	7	1	31	31	0	0	1	168.232	1	169.977853	1	correct	2	2	cross_decade	ls	False
+884.34	5.202	math	171	884.54	8+30=45	block2	math	math	2	1.152251	1	8	30	1	38	45	-7	7	1	170.665	1	171.817251	0	incorrect	1	1	no_cross_decade	sl	False
+889.542	5.202	autobio	172	889.742	[withheld: autobiographical statement]	block2	autobio	memory	2	1.742806	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	172.514	1	174.256806	0	no math	n/a	n/a	n/a	n/a	False
+894.744	5.202	autobio	173	894.944	[withheld: autobiographical statement]	block2	autobio	memory	2	1.957612	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	174.948	1	176.905612	1	no math	n/a	n/a	n/a	n/a	False
+899.946	5.202	autobio	174	900.146	[withheld: autobiographical statement]	block2	autobio	memory	1	1.507261	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	177.598	1	179.105261	1	no math	n/a	n/a	n/a	n/a	False
+905.148	5.202	math	175	905.348	16+8=22	block2	math	math	2	2.668029	1	16	8	1	24	22	2	2	1	179.797	1	182.465029	0	incorrect	2	2	cross_decade	ls	False
+910.35	5.202	math	176	910.55	7+34=41	block2	math	math	1	1.366272	1	7	34	1	41	41	0	0	1	183.147	1	184.513272	1	correct	2	1	cross_decade	sl	False
+915.552	5.202	fact	177	915.752	Mark Twain wrote Tom Sawyer	block2	fact	memory	2	3.347204	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	185.214	1	188.561204	0	no math	n/a	n/a	n/a	n/a	False
+920.754	5.202	autobio	178	920.954	[withheld: autobiographical statement]	block2	autobio	memory	2	1.026179	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	189.263	1	190.289179	0	no math	n/a	n/a	n/a	n/a	False
+925.956	5.202	math	179	926.156	5+63=56	block2	math	math	2	1.773953	1	5	63	1	68	56	12	12	1	190.98	1	192.753953	0	incorrect	1	1	no_cross_decade	sl	False
+931.158	5.202	math	180	931.358	9+86=95	block2	math	math	1	1.482453	1	9	86	1	95	95	0	0	1	193.447	1	194.929453	0	correct	2	1	cross_decade	sl	False
+936.36	5.202	math	181	936.56	47+9=56	block2	math	math	1	2.00424	1	47	9	1	56	56	0	0	1	195.629	1	197.63324	1	correct	2	2	cross_decade	ls	False
+941.562	5.202	math	182	941.762	42+6=59	block2	math	math	2	1.264307	1	42	6	1	48	59	-11	11	1	198.329	1	199.593307	0	incorrect	1	2	no_cross_decade	ls	False
+946.764	5.202	autobio	183	946.964	[withheld: autobiographical statement]	block2	autobio	memory	2	1.097333	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	200.296	1	201.393333	0	no math	n/a	n/a	n/a	n/a	False
+951.966	5.202	math	184	952.166	56+6=64	block2	math	math	2	1.242128	1	56	6	1	62	64	-2	2	1	202.095	1	203.337128	0	incorrect	2	2	cross_decade	ls	False
+957.168	5.202	math	185	957.368	10+1=11	block2	math	math	1	1.012745	1	10	1	1	11	11	0	0	1	204.028	1	205.040745	1	correct	1	2	no_cross_decade	ls	False
+962.37	5.202	autobio	186	962.57	[withheld: autobiographical statement]	block2	autobio	memory	1	1.42443	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	205.729	1	207.15343	0	no math	n/a	n/a	n/a	n/a	False
+967.572	5.202	math	187	967.772	24+7=31	block2	math	math	1	1.05245	1	24	7	1	31	31	0	0	1	207.845	1	208.89745	0	correct	2	2	cross_decade	ls	False
+972.774	5.202	autobio	188	972.974	[withheld: autobiographical statement]	block2	autobio	memory	2	1.894603	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	209.595	1	211.489603	0	no math	n/a	n/a	n/a	n/a	False
+977.976	5.202	autobio	189	978.176	[withheld: autobiographical statement]	block2	autobio	memory	2	0.991149	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	212.178	1	213.169149	0	no math	n/a	n/a	n/a	n/a	False
+983.178	5.202	math	190	983.378	7+67=73	block2	math	math	2	2.012442	1	7	67	1	74	73	1	1	1	213.861	1	215.873442	0	incorrect	2	1	cross_decade	sl	False
+988.38	5.202	autobio	191	988.58	[withheld: autobiographical statement]	block2	autobio	memory	2	2.016573	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	216.561	1	218.577573	1	no math	n/a	n/a	n/a	n/a	False
+993.582	5.202	autobio	192	993.782	[withheld: autobiographical statement]	block2	autobio	memory	1	1.123664	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	219.278	1	220.401664	1	no math	n/a	n/a	n/a	n/a	False
+998.784	5.202	autobio	193	998.984	[withheld: autobiographical statement]	block2	autobio	memory	2	1.203653	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	221.093	1	222.296653	1	no math	n/a	n/a	n/a	n/a	False
+1003.986	5.202	rest	194	1004.186	+	block2	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	222.986127	1	n/a	1	no math	n/a	n/a	n/a	n/a	False
+1009.188	5.202	autobio	195	1009.388	[withheld: autobiographical statement]	block2	autobio	memory	1	2.006237	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	228.027	1	230.033237	1	no math	n/a	n/a	n/a	n/a	False
+1014.39	5.202	fact	196	1014.59	Paris is a city in Spain	block2	fact	memory	2	1.595388	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	230.726	1	232.321388	0	no math	n/a	n/a	n/a	n/a	False
+1019.592	5.202	autobio	197	1019.792	[withheld: autobiographical statement]	block2	autobio	memory	2	1.048006	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	233.009	1	234.057006	0	no math	n/a	n/a	n/a	n/a	False
+1024.794	5.202	math	198	1024.994	24+2=19	block2	math	math	2	1.105415	1	24	2	1	26	19	7	7	1	234.76	1	235.865415	0	incorrect	1	2	no_cross_decade	ls	False
+1029.996	5.202	autobio	199	1030.196	[withheld: autobiographical statement]	block2	autobio	memory	2	2.042114	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	236.559	1	238.601114	0	no math	n/a	n/a	n/a	n/a	False
+1035.198	5.202	math	200	1035.398	6+22=33	block2	math	math	2	1.253197	1	6	22	1	28	33	-5	5	1	239.292	1	240.545197	0	incorrect	1	1	no_cross_decade	sl	False
+1040.4	5.202	autobio	201	1040.6	[withheld: autobiographical statement]	block2	autobio	memory	2	2.062833	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	241.242	1	243.304833	0	no math	n/a	n/a	n/a	n/a	False
+1045.602	5.202	fact	202	1045.802	Boston is the capital of New York	block2	fact	memory	2	1.697705	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	243.991	1	245.688705	0	no math	n/a	n/a	n/a	n/a	False
+1050.804	5.202	math	203	1051.004	16+8=24	block2	math	math	1	2.841821	1	16	8	1	24	24	0	0	1	246.391	1	249.232821	0	correct	2	2	cross_decade	ls	False
+1056.006	5.202	math	204	1056.206	44+9=51	block2	math	math	2	1.692539	1	44	9	1	53	51	2	2	1	249.924	1	251.616539	0	incorrect	2	2	cross_decade	ls	False
+1061.208	5.202	rest	205	1061.408	+	block2	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	252.306013	1	n/a	0	no math	n/a	n/a	n/a	n/a	False
+1066.41	5.202	autobio	206	1066.61	[withheld: autobiographical statement]	block2	autobio	memory	2	1.452592	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	257.34	1	258.792592	0	no math	n/a	n/a	n/a	n/a	False
+1071.612	5.202	math	207	1071.812	42+6=48	block2	math	math	1	1.622255	1	42	6	1	48	48	0	0	1	259.491	1	261.113255	0	correct	1	2	no_cross_decade	ls	False
+1076.814	5.202	fact	208	1077.014	Hellen Keller was blind	block2	fact	memory	1	1.466555	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	261.807	1	263.273555	1	no math	n/a	n/a	n/a	n/a	False
+1082.016	5.202	autobio	209	1082.216	[withheld: autobiographical statement]	block2	autobio	memory	1	1.011937	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	263.973	1	264.984937	0	no math	n/a	n/a	n/a	n/a	False
+1087.218	5.202	fact	210	1087.418	Albert Einstein was a poet	block2	fact	memory	2	1.175266	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	265.674	1	266.849266	0	no math	n/a	n/a	n/a	n/a	False
+1092.42	5.202	math	211	1092.62	24+5=39	block2	math	math	2	1.493753	1	24	5	1	29	39	-10	10	1	267.539	1	269.032753	1	incorrect	1	2	no_cross_decade	ls	False
+1097.622	5.202	math	212	1097.822	4+25=29	block2	math	math	1	1.094389	1	4	25	1	29	29	0	0	1	269.722	1	270.816389	1	correct	1	1	no_cross_decade	sl	False
+1102.824	5.202	fact	213	1103.024	Rock n' roll music has a slow rhythm	block2	fact	memory	2	1.582812	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	271.506	1	273.088812	1	no math	n/a	n/a	n/a	n/a	False
+1108.026	5.202	rest	214	1108.226	+	block2	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	273.778286	1	n/a	0	no math	n/a	n/a	n/a	n/a	False
+1113.228	5.202	autobio	215	1113.428	[withheld: autobiographical statement]	block2	autobio	memory	2	1.10717	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	278.822	1	279.92917	0	no math	n/a	n/a	n/a	n/a	False
+1118.43	5.202	fact	216	1118.63	The Grand Canyon is in New York	block2	fact	memory	2	1.058746	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	280.622	1	281.680746	1	no math	n/a	n/a	n/a	n/a	False
+1123.632	5.202	math	217	1123.832	2+52=56	block2	math	math	2	1.725691	1	2	52	1	54	56	-2	2	1	282.371	1	284.096691	0	incorrect	1	1	no_cross_decade	sl	False
+1128.834	5.202	math	218	1129.034	2+52=54	block2	math	math	1	0.949111	1	2	52	1	54	54	0	0	1	284.788	1	285.737111	0	correct	1	1	no_cross_decade	sl	False
+1134.036	5.202	math	219	1134.236	53+9=62	block2	math	math	1	1.530518	1	53	9	1	62	62	0	0	1	286.438	1	287.968518	0	correct	2	2	cross_decade	ls	False
+1139.238	5.202	rest	220	1139.438	+	block2	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	288.657992	1	n/a	0	no math	n/a	n/a	n/a	n/a	False
+1144.44	5.202	autobio	221	1144.64	[withheld: autobiographical statement]	block2	autobio	memory	1	1.496957	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	293.704	1	295.200957	1	no math	n/a	n/a	n/a	n/a	False
+1149.642	5.202	autobio	222	1149.842	[withheld: autobiographical statement]	block2	autobio	memory	2	1.161323	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	295.887	1	297.048323	1	no math	n/a	n/a	n/a	n/a	False
+1154.844	5.202	autobio	223	1155.044	[withheld: autobiographical statement]	block2	autobio	memory	2	1.44813	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	297.737	1	299.18513	0	no math	n/a	n/a	n/a	n/a	False
+1160.046	5.202	rest	224	1160.246	+	block2	rest	rest	n/a	n/a	0	0	0	0	0	0	0	0	0	299.874604	1	n/a	0	no math	n/a	n/a	n/a	n/a	False
+1165.248	5.202	fact	225	1165.448	Trumpets are stringed instruments	block2	fact	memory	2	2.008779	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	304.92	1	306.928779	1	no math	n/a	n/a	n/a	n/a	False
+1170.45	5.202	fact	226	1170.65	Neurologists study the liver	block2	fact	memory	2	1.165724	0	n/a	n/a	n/a	n/a	n/a	n/a	n/a	0	307.619	1	308.784724	1	no math	n/a	n/a	n/a	n/a	False

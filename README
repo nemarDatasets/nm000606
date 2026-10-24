@@ -1,0 +1,32 @@
+# MMR task HFB power envelopes (figshare 14675415) - PRIVATE NEMAR COPY, DERIVATIVE, NOT VOLTAGE
+
+Private NEMAR copy of figshare record 14675415 (doi:10.6084/m9.figshare.14675415.v2); do not publish. The record is licensed
+CC BY 4.0 (Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas, 2021). This copy was deposited as a PRIVATE, never-published
+NEMAR dataset by decision of Bruno Aristimunha (October 2026). Publication, release or any change of visibility is not
+authorised for this copy.
+
+## What this is: a band-power ENVELOPE, not voltage
+- The signal is the high-frequency broadband (HFB) POWER ENVELOPE, 70-170 Hz, computed by the authors: notch filter
+  (57-63, 117-123, 177-183 Hz), common-average re-reference, Morlet wavelet power at 70-170 Hz in 10 Hz steps, each sample
+  rescaled by the log ratio to the whole recording, averaged over 70-170 Hz, then band-passed 0.1-1 Hz (record text).
+- It is NOT a voltage time series and has no physical unit (values are normalised, roughly z-scored, bounded below and
+  right-skewed). The raw voltage recording is not part of the release.
+- Counting rule: under Bruno Aristimunha's rule of October 2026 ("power envelopes" do not count as time series), this
+  dataset is NOT counted as iEEG time series (hours or subjects) in the atlas. It is kept as a private, uncounted derivative.
+
+## Contents
+- 1 participant (`sub-01` = release patient S19_137, Stanford; Lyu et al. 2021 PNAS 118:e2100522118), task `mmr`
+  (math, autobiographical-memory and fact statements, true/false response).
+- One run `acq-hfb`: 226 trial epochs x 170 channels x 2601 samples at 500 Hz (epoch -0.2 to 5.0 s around the
+  statement onset), written back to back (0.327 h of epochs; discontinuous at every trial boundary). `events.tsv` gives
+  each epoch, its stimulus onset and the non-identifying trial columns of the release `trialinfo` table.
+- Values: float32 of the release float64 (max relative error 5.96e-08, code/precision_report.json).
+- Channels: release `label`; status bad = release `badChan`. Electrode positions: release `elinfo` MNI coordinates
+  (space-Other, template not stated) with its anatomical labels; the whole `elinfo` table is in sourcedata as TSV.
+
+## Withheld from the release
+- `volumes` (256x256x256 MRI volume, may show the face) and `cortex` (surface meshes).
+- Recording block file names, the absolute `StimulusOnsetTime` clock, the texts of autobiographical statements (they can be
+  personal), per-sample bad-index lists and the per-channel copies of `trialinfo` (`trialinfo_all`).
+- The release MAT itself (it contains the MRI volume). Everything kept is listed in
+  sourcedata/figshare-14675415/iEEG_data_fields.json.

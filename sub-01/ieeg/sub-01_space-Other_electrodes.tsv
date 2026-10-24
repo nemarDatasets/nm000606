@@ -1,0 +1,171 @@
+name	x	y	z	size	group	hemisphere	tissue	FS_label	FS_vol	Desikan_Killiany	Destrieux	Yeo7	Yeo17	region_label
+LA1	-2.710781	39.604269	-22.713161	n/a	LA	L	GM	LA1	ctx-lh-medialorbitofrontal	medialorbitofrontal	S_orbital_med-olfact	Limbic	17Networks_10	ORB
+LA2	-6.829661	38.827695	-19.485092	n/a	LA	L	WM	LA2	Left-Cerebral-White-Matter	medialorbitofrontal	S_orbital_med-olfact	Limbic	17Networks_10	ORB
+LA3	-10.948541	38.051121	-16.257022	n/a	LA	L	WM	LA3	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	ORB
+LA4	-15.174867	37.392961	-12.858865	n/a	LA	L	WM	LA4	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	ORB
+LA5	-19.401193	36.7348	-9.460708	n/a	LA	L	WM	LA5	Left-Cerebral-White-Matter	lateralorbitofrontal	S_orbital-H_Shaped	Frontoparietal	17Networks_10	ORB
+LA6	-23.452518	35.972615	-6.271232	n/a	LA	L	WM	LA6	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	WHITE MATTER
+LA7	-27.503843	35.210429	-3.081755	n/a	LA	L	WM	LA7	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	WHITE MATTER
+LA8	-31.68789	34.506286	0.200079	n/a	LA	L	GM	LA8	ctx-lh-parstriangularis	parstriangularis	Lat_Fis-ant-Horizont	Ventral Attention	17Networks_8	IFG
+LA9	-35.871936	33.802143	3.481913	n/a	LA	L	WM	LA9	Left-Cerebral-White-Matter	parstriangularis	Lat_Fis-ant-Horizont	Ventral Attention	17Networks_8	IFG
+LA10	-39.914875	33.138823	6.716396	n/a	LA	L	WM	LA10	Left-Cerebral-White-Matter	rostralmiddlefrontal	S_front_inf	Frontoparietal	17Networks_12	IFG
+LA11	-43.957931	32.475604	9.95098	n/a	LA	L	WM	LA11	Left-Cerebral-White-Matter	parstriangularis	S_front_inf	Frontoparietal	17Networks_12	IFG
+LA12	-48.00087	31.812284	13.185462	n/a	LA	L	WM	LA12	Left-Cerebral-White-Matter	parstriangularis	G_front_inf-Triangul	Frontoparietal	17Networks_17	IFG
+LB1	-18.753196	-5.931579	-21.639224	n/a	LB	L	WM	LB1	Left-Hippocampus	Left-Hippocampus	Depth	Depth	Depth	AMY
+LB2	-24.050906	-6.217458	-21.372826	n/a	LB	L	WM	LB2	Left-Amygdala	Left-Amygdala	Depth	Depth	Depth	AMY
+LB3	-29.348616	-6.503336	-21.106429	n/a	LB	L	WM	LB3	Left-Amygdala	Left-Amygdala	Depth	Depth	Depth	AMY
+LB4	-34.620915	-6.921592	-21.199555	n/a	LB	L	WM	LB4	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	AMY
+LB5	-39.893214	-7.339847	-21.292682	n/a	LB	L	WM	LB5	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	WHITE MATTER
+LB6	-45.062996	-7.601763	-21.234051	n/a	LB	L	WM	LB6	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	WHITE MATTER
+LB7	-50.232778	-7.863679	-21.175421	n/a	LB	L	WM	LB7	Left-Cerebral-White-Matter	middletemporal	S_temporal_inf	Default	17Networks_17	MTG
+LB8	-55.597307	-7.940622	-20.953999	n/a	LB	L	WM	LB8	Left-Cerebral-White-Matter	middletemporal	G_temporal_middle	Default	17Networks_17	MTG
+LB9	-60.961731	-8.01756	-20.732572	n/a	LB	L	WM	LB9	Left-Cerebral-White-Matter	middletemporal	G_temporal_middle	Default	17Networks_17	MTG
+LB10	-66.32626	-8.094503	-20.51115	n/a	LB	L	WM	LB10	Unknown	Unknown	Depth	Depth	Depth	MTG
+LC1	-23.300849	-33.641828	-8.020662	n/a	LC	L	WM	LC1	Left-Hippocampus	Left-Hippocampus	Depth	Depth	Depth	HIPPOCAMPUS POSTERIOR
+LC2	-28.444323	-34.176642	-8.861629	n/a	LC	L	WM	LC2	Left-Hippocampus	Left-Hippocampus	Depth	Depth	Depth	HIPPOCAMPUS POSTERIOR
+LC3	-33.587797	-34.711456	-9.702595	n/a	LC	L	WM	LC3	Left-Cerebral-White-Matter	undefined	Unknown	FreeSurfer_Defined_Medial_Wall	FreeSurfer_Defined_Medial_Wall	HIPPOCAMPUS POSTERIOR
+LC4	-38.707294	-35.214352	-10.856855	n/a	LC	L	WM	LC4	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	ITG
+LC5	-43.826791	-35.717248	-12.011114	n/a	LC	L	WM	LC5	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	ITG
+LC6	-48.916819	-36.074513	-13.19969	n/a	LC	L	WM	LC6	Left-Cerebral-White-Matter	middletemporal	S_temporal_sup	Default	17Networks_17	ITG
+LC7	-54.006748	-36.431766	-14.388152	n/a	LC	L	WM	LC7	Left-Cerebral-White-Matter	middletemporal	S_temporal_sup	Default	17Networks_17	STS
+LC8	-59.096776	-36.789032	-15.576728	n/a	LC	L	WM	LC8	Left-Cerebral-White-Matter	middletemporal	S_temporal_sup	Default	17Networks_17	STS
+empty1	n/a	n/a	n/a	n/a	empty	n/a	empty1	empty1	empty1	empty1	empty1	empty1	empty1	OUT OF BRAIN
+empty2	n/a	n/a	n/a	n/a	empty	n/a	empty2	empty2	empty2	empty2	empty2	empty2	empty2	OUT OF BRAIN
+LD1	-4.406897	20.652878	-19.097522	n/a	LD	L	WM	LD1	Left-Cerebral-White-Matter	medialorbitofrontal	G_rectus	Limbic	17Networks_10	mPFC
+LD2	-5.58022	22.990335	-13.735083	n/a	LD	L	GM	LD2	ctx-lh-rostralanteriorcingulate	medialorbitofrontal	S_suborbital	Limbic	17Networks_10	mPFC
+LD3	-6.030444	25.162039	-9.213477	n/a	LD	L	GM	LD3	ctx-lh-rostralanteriorcingulate	rostralanteriorcingulate	S_pericallosal	Default	17Networks_16	mPFC
+LD4	-6.428397	27.488759	-3.817321	n/a	LD	L	WM	LD4	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	mPFC
+LD5	-6.765899	29.756501	0.487241	n/a	LD	L	WM	LD5	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	WHITE MATTER
+LD6	-7.163852	32.083221	5.883397	n/a	LD	L	WM	LD6	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	WHITE MATTER
+LD7	-7.899877	34.152114	10.675603	n/a	LD	L	WM	LD7	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	WHITE MATTER
+LD8	-8.635901	36.221006	15.467808	n/a	LD	L	WM	LD8	Left-Cerebral-White-Matter	superiorfrontal	G&S_cingul-Ant	Default	17Networks_16	ACC
+LD9	-9.168472	38.238477	20.457635	n/a	LD	L	GM	LD9	ctx-lh-caudalanteriorcingulate	superiorfrontal	G&S_cingul-Ant	Default	17Networks_16	ACC
+LD10	-9.701047	40.256049	25.447459	n/a	LD	L	GM	LD10	ctx-lh-superiorfrontal	superiorfrontal	G&S_cingul-Ant	Default	17Networks_16	mSFG
+LD11	-10.261215	42.32709	30.589642	n/a	LD	L	WM	LD11	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	mSFG
+LD12	-10.821388	44.398233	35.731821	n/a	LD	L	WM	LD12	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	mSFG
+LD13	-11.357624	46.386331	40.547094	n/a	LD	L	WM	LD13	Left-Cerebral-White-Matter	superiorfrontal	G_front_sup	Default	17Networks_17	mSFG
+LD14	-11.893861	48.374333	45.362479	n/a	LD	L	GM	LD14	ctx-lh-superiorfrontal	superiorfrontal	G_front_sup	Default	17Networks_17	mSFG
+LE1	-4.442386	30.859228	15.67911	n/a	LE	L	WM	LE1	Left-Cerebral-White-Matter	caudalanteriorcingulate	S_pericallosal	Default	17Networks_16	ACC
+LE2	-5.662317	31.458358	20.677945	n/a	LE	L	GM	LE2	ctx-lh-caudalanteriorcingulate	caudalanteriorcingulate	S_pericallosal	Default	17Networks_8	ACC
+LE3	-6.242246	32.384473	26.297805	n/a	LE	L	GM	LE3	ctx-lh-caudalanteriorcingulate	caudalanteriorcingulate	G&S_cingul-Ant	Default	17Networks_8	ACC
+LE4	-7.284583	33.276174	31.455983	n/a	LE	L	WM	LE4	Left-Cerebral-White-Matter	superiorfrontal	G&S_cingul-Ant	Default	17Networks_16	mSFG
+LE5	-8.104142	33.939041	36.498753	n/a	LE	L	WM	LE5	Left-Cerebral-White-Matter	superiorfrontal	G_front_sup	Default	17Networks_13	mSFG
+LE6	-9.011333	34.757086	41.79416	n/a	LE	L	WM	LE6	Left-Cerebral-White-Matter	superiorfrontal	G_front_sup	Frontoparietal	17Networks_13	mSFG
+LE7	-9.865268	35.570264	47.490459	n/a	LE	L	WM	LE7	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	mSFG
+LE8	-10.861692	36.640434	52.597658	n/a	LE	L	GM	LE8	ctx-lh-superiorfrontal	superiorfrontal	G_front_sup	Default	17Networks_17	SFG
+LF1	-8.718084	17.067477	24.105507	n/a	LF	L	WM	LF1	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	MCC
+LF2	-9.646885	17.579959	29.5303	n/a	LF	L	GM	LF2	ctx-lh-caudalanteriorcingulate	caudalanteriorcingulate	G&S_cingul-Mid-Ant	Ventral Attention	17Networks_8	MCC
+LF3	-9.849681	17.62605	34.99962	n/a	LF	L	GM	LF3	ctx-lh-superiorfrontal	superiorfrontal	G&S_cingul-Mid-Ant	Ventral Attention	17Networks_8	MCC
+LF4	-10.033125	17.886858	40.38587	n/a	LF	L	WM	LF4	Left-Cerebral-White-Matter	superiorfrontal	G&S_cingul-Mid-Ant	Ventral Attention	17Networks_8	mSFG
+LF5	-10.062354	17.930771	46.001469	n/a	LF	L	WM	LF5	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	mSFG
+LF6	-10.188247	18.240984	51.355811	n/a	LF	L	WM	LF6	Left-Cerebral-White-Matter	superiorfrontal	G_front_sup	Default	17Networks_17	WHITE MATTER
+LF7	-10.783195	18.567235	56.85014	n/a	LF	L	WM	LF7	Left-Cerebral-White-Matter	superiorfrontal	G_front_sup	Default	17Networks_17	WHITE MATTER
+LF8	-11.36922	19.14938	61.939019	n/a	LF	L	GM	LF8	ctx-lh-superiorfrontal	superiorfrontal	G_front_sup	Default	17Networks_17	SFG
+LG1	-7.35577	-10.021817	30.823684	n/a	LG	L	WM	LG1	Left-Cerebral-White-Matter	posteriorcingulate	S_pericallosal	Frontoparietal	17Networks_11	MCC
+LG2	-8.219918	-9.802034	36.267244	n/a	LG	L	WM	LG2	Left-Cerebral-White-Matter	posteriorcingulate	G&S_cingul-Mid-Post	Somatomotor	17Networks_7	MCC
+LG3	-9.084067	-9.582251	41.710805	n/a	LG	L	WM	LG3	Left-Cerebral-White-Matter	superiorfrontal	G&S_cingul-Mid-Post	Somatomotor	17Networks_3	MCC
+LG4	-10.004056	-9.393979	47.006774	n/a	LG	L	GM	LG4	ctx-lh-superiorfrontal	superiorfrontal	G&S_cingul-Mid-Post	Somatomotor	17Networks_3	MCC
+LG5	-10.924045	-9.205707	52.302743	n/a	LG	L	WM	LG5	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	mSFG
+LG6	-11.881881	-9.003605	57.690825	n/a	LG	L	WM	LG6	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	mSFG
+LG7	-12.839718	-8.801503	63.078906	n/a	LG	L	WM	LG7	Left-Cerebral-White-Matter	superiorfrontal	G_front_sup	Ventral Attention	17Networks_7	mSFG
+LG8	-13.488748	-8.641734	66.679003	n/a	LG	L	GM	LG8	ctx-lh-superiorfrontal	superiorfrontal	S_precentral-sup-part	Somatomotor	17Networks_3	PRECENTRAL GYRUS
+LG9	-14.137779	-8.481965	70.279101	n/a	LG	L	GM	LG9	ctx-lh-superiorfrontal	superiorfrontal	S_precentral-sup-part	Somatomotor	17Networks_6	PRECENTRAL GYRUS
+LG10	-14.786809	-8.322196	73.879198	n/a	LG	L	WM	LG10	Unknown	Unknown	Depth	Depth	Depth	SFG
+LH1	-39.342122	12.197223	-7.055663	n/a	LH	L	GM	LH1	ctx-lh-insula	insula	G_insular_short	Ventral Attention	17Networks_8	INSULA
+LH2	-39.269403	9.063044	-4.57618	n/a	LH	L	GM	LH2	ctx-lh-insula	insula	G_insular_short	Ventral Attention	17Networks_7	INSULA
+LH3	-39.196685	5.928865	-2.096696	n/a	LH	L	GM	LH3	ctx-lh-insula	insula	G_insular_short	Ventral Attention	17Networks_7	INSULA
+LH4	-39.071662	2.586052	0.286857	n/a	LH	L	GM	LH4	ctx-lh-insula	insula	G_insular_short	Ventral Attention	17Networks_7	INSULA
+LH5	-38.946639	-0.756761	2.67041	n/a	LH	L	GM	LH5	ctx-lh-insula	insula	G_insular_short	Ventral Attention	17Networks_7	INSULA
+LH6	-38.949978	-3.953976	5.35443	n/a	LH	L	GM	LH6	ctx-lh-insula	insula	G_insular_short	Ventral Attention	17Networks_7	INSULA
+LH7	-38.953317	-7.151191	8.03845	n/a	LH	L	GM	LH7	ctx-lh-insula	insula	G_insular_short	Ventral Attention	17Networks_7	INSULA
+LH8	-38.933192	-10.272368	10.538859	n/a	LH	L	GM	LH8	ctx-lh-insula	insula	G_Ins_lg&S_cent_ins	Ventral Attention	17Networks_7	INSULA
+LH9	-39.065301	-13.731894	13.224778	n/a	LH	L	GM	LH9	ctx-lh-insula	insula	G_Ins_lg&S_cent_ins	Somatomotor	17Networks_4	INSULA
+LH10	-39.19741	-17.19142	15.910697	n/a	LH	L	GM	LH10	ctx-lh-postcentral	postcentral	S_circular_insula_sup	Somatomotor	17Networks_4	PRECENTRAL GYRUS
+LJ1	-11.51862	-28.129108	29.103661	n/a	LJ	L	WM	LJ1	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	PMC
+LJ2	-12.248777	-31.376747	33.109553	n/a	LJ	L	WM	LJ2	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	PMC
+LJ3	-12.978934	-34.624386	37.115445	n/a	LJ	L	WM	LJ3	Left-Cerebral-White-Matter	posteriorcingulate	S_cingul-Marginalis	Ventral Attention	17Networks_11	PMC
+LJ4	-14.097615	-37.725406	41.100432	n/a	LJ	L	WM	LJ4	Left-Cerebral-White-Matter	precuneus	S_subparietal	Default	17Networks_16	PMC
+LJ5	-14.716714	-40.660629	45.052486	n/a	LJ	L	WM	LJ5	Left-Cerebral-White-Matter	precuneus	S_cingul-Marginalis	Ventral Attention	17Networks_7	WHITE MATTER
+LJ6	-15.335808	-43.595858	49.004431	n/a	LJ	L	WM	LJ6	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	WHITE MATTER
+LJ7	-16.191701	-46.594447	53.386431	n/a	LJ	L	WM	LJ7	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	WHITE MATTER
+LJ8	-17.047587	-49.593041	57.768321	n/a	LJ	L	GM	LJ8	ctx-lh-superiorparietal	superiorparietal	G_parietal_sup	Dorsal Attention	17Networks_6	SPL
+LJ9	-17.894954	-52.407855	61.929472	n/a	LJ	L	WM	LJ9	Left-Cerebral-White-Matter	superiorparietal	G_parietal_sup	Dorsal Attention	17Networks_6	SPL
+LJ10	-18.742327	-55.222663	66.090734	n/a	LJ	L	WM	LJ10	Left-Cerebral-White-Matter	superiorparietal	S_intrapariet&P_trans	Dorsal Attention	17Networks_5	SPL
+empty3	n/a	n/a	n/a	n/a	empty	n/a	empty3	empty3	empty3	empty3	empty3	empty3	empty3	OUT OF BRAIN
+empty4	n/a	n/a	n/a	n/a	empty	n/a	empty4	empty4	empty4	empty4	empty4	empty4	empty4	OUT OF BRAIN
+LK1	-9.318951	-40.757034	23.607499	n/a	LK	L	WM	LK1	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	PMC
+LK2	-11.822419	-43.07685	27.453646	n/a	LK	L	WM	LK2	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	PMC
+LK3	-14.325886	-45.396665	31.299794	n/a	LK	L	WM	LK3	Left-Cerebral-White-Matter	precuneus	S_subparietal	Default	17Networks_16	PMC
+LK4	-16.61954	-47.815186	35.397234	n/a	LK	L	WM	LK4	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	PMC
+LK5	-18.913195	-50.233707	39.494674	n/a	LK	L	WM	LK5	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	PMC
+LK6	-21.032262	-52.662065	43.746215	n/a	LK	L	WM	LK6	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	SPL
+LK7	-23.151329	-55.090423	47.997757	n/a	LK	L	WM	LK7	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	SPL
+LK8	-25.380598	-57.423431	52.241842	n/a	LK	L	WM	LK8	Left-Cerebral-White-Matter	inferiorparietal	S_intrapariet&P_trans	Frontoparietal	17Networks_12	SPL
+LK9	-27.609868	-59.756438	56.485928	n/a	LK	L	GM	LK9	ctx-lh-superiorparietal	superiorparietal	S_intrapariet&P_trans	Frontoparietal	17Networks_12	SPL
+LK10	-29.896229	-62.131391	60.595705	n/a	LK	L	WM	LK10	Unknown	Unknown	Depth	Depth	Depth	IPS
+LM1	-6.881424	-47.648494	8.30516	n/a	LM	L	WM	LM1	Left-Cerebral-White-Matter	isthmuscingulate	G_cingul-Post-ventral	Default	17Networks_16	PMC
+LM2	-9.296859	-50.63208	11.938883	n/a	LM	L	WM	LM2	Left-Cerebral-White-Matter	isthmuscingulate	S_pericallosal	Default	17Networks_16	PMC
+LM3	-11.712293	-53.615666	15.572605	n/a	LM	L	WM	LM3	Left-Cerebral-White-Matter	Left-Cerebral-White-Matter	Depth	Depth	Depth	PMC
+LM4	-14.000766	-56.548237	18.981861	n/a	LM	L	GM	LM4	ctx-lh-precuneus	precuneus	S_parieto_occipital	Default	17Networks_15	PMC
+LM5	-16.289238	-59.480809	22.391117	n/a	LM	L	WM	LM5	Left-Cerebral-White-Matter	precuneus	S_parieto_occipital	Default	17Networks_15	PMC
+LM6	-18.746043	-62.767174	25.803165	n/a	LM	L	GM	LM6	ctx-lh-precuneus	precuneus	S_parieto_occipital	Frontoparietal	17Networks_11	SPL
+LM7	-21.202847	-66.05354	29.215212	n/a	LM	L	WM	LM7	Left-Cerebral-White-Matter	precuneus	S_parieto_occipital	Frontoparietal	17Networks_11	SPL
+LM8	-23.588275	-69.188519	32.580558	n/a	LM	L	WM	LM8	Unknown	Unknown	Depth	Depth	Depth	SPL
+LM9	-25.973704	-72.323499	35.945904	n/a	LM	L	GM	LM9	ctx-lh-inferiorparietal	inferiorparietal	S_oc_sup&transversal	Visual	17Networks_5	SPL
+LM10	-28.095933	-75.827093	39.241553	n/a	LM	L	GM	LM10	ctx-lh-inferiorparietal	inferiorparietal	S_oc_sup&transversal	Visual	17Networks_5	SPL
+LM11	-30.218163	-79.330688	42.537201	n/a	LM	L	GM	LM11	ctx-lh-inferiorparietal	inferiorparietal	G_occipital_middle	Frontoparietal	17Networks_15	SPL
+LM12	-32.551837	-82.498907	45.960405	n/a	LM	L	WM	LM12	Unknown	Unknown	Depth	Depth	Depth	SPL
+RA1	7.627901	13.41383	22.783243	n/a	RA	R	WM	RA1	Right-Cerebral-White-Matter	caudalanteriorcingulate	S_pericallosal	Default	17Networks_8	MCC
+RA2	8.579812	14.434672	27.787529	n/a	RA	R	WM	RA2	Right-Cerebral-White-Matter	Right-Cerebral-White-Matter	Depth	Depth	Depth	MCC
+RA3	9.531723	15.455514	32.791815	n/a	RA	R	GM	RA3	ctx-rh-caudalanteriorcingulate	caudalanteriorcingulate	G&S_cingul-Mid-Ant	Ventral Attention	17Networks_8	MCC
+RA4	10.573274	16.724675	38.097019	n/a	RA	R	GM	RA4	ctx-rh-superiorfrontal	superiorfrontal	G&S_cingul-Mid-Ant	Ventral Attention	17Networks_8	MCC
+RA5	11.614825	17.993837	43.402222	n/a	RA	R	WM	RA5	Right-Cerebral-White-Matter	superiorfrontal	G&S_cingul-Mid-Ant	Ventral Attention	17Networks_8	mSFG
+RA6	12.495677	19.328049	48.630709	n/a	RA	R	WM	RA6	Right-Cerebral-White-Matter	Right-Cerebral-White-Matter	Depth	Depth	Depth	WHITE MATTER
+RA7	13.37653	20.662261	53.859196	n/a	RA	R	GM	RA7	ctx-rh-superiorfrontal	superiorfrontal	G_front_sup	Default	17Networks_17	SFG
+RA8	14.461114	22.076411	59.048276	n/a	RA	R	WM	RA8	Unknown	Unknown	Depth	Depth	Depth	SFG
+RA9	15.545692	23.490568	64.237465	n/a	RA	R	WM	RA9	Unknown	Unknown	Depth	Depth	Depth	OUT OF BRAIN
+RA10	16.535415	24.750137	69.419284	n/a	RA	R	WM	RA10	Unknown	Unknown	Depth	Depth	Depth	OUT OF BRAIN
+RB1	11.990777	-5.459348	28.925116	n/a	RB	R	WM	RB1	Right-Cerebral-White-Matter	Right-Cerebral-White-Matter	Depth	Depth	Depth	WHITE MATTER
+RB2	12.88629	-4.722679	34.226542	n/a	RB	R	WM	RB2	Right-Cerebral-White-Matter	Right-Cerebral-White-Matter	Depth	Depth	Depth	WHITE MATTER
+RB3	13.781803	-3.986011	39.527969	n/a	RB	R	WM	RB3	Right-Cerebral-White-Matter	superiorfrontal	G&S_cingul-Mid-Post	Somatomotor	17Networks_3	MCC
+RB4	14.186021	-3.347137	44.722784	n/a	RB	R	GM	RB4	ctx-rh-superiorfrontal	superiorfrontal	G&S_cingul-Mid-Post	Somatomotor	17Networks_3	MCC
+RB5	14.59024	-2.708263	49.917599	n/a	RB	R	WM	RB5	Right-Cerebral-White-Matter	superiorfrontal	G&S_cingul-Mid-Post	Somatomotor	17Networks_3	mSFG
+RB6	14.920716	-1.743105	55.315312	n/a	RB	R	WM	RB6	Right-Cerebral-White-Matter	Right-Cerebral-White-Matter	Depth	Depth	Depth	mSFG
+RB7	15.251192	-0.777946	60.713024	n/a	RB	R	WM	RB7	Right-Cerebral-White-Matter	superiorfrontal	S_front_sup	Dorsal Attention	17Networks_6	mSFG
+RB8	15.808485	0.301812	66.033532	n/a	RB	R	WM	RB8	Right-Cerebral-White-Matter	superiorfrontal	G_front_sup	Ventral Attention	17Networks_7	mSFG
+RB9	16.365778	1.381571	71.354039	n/a	RB	R	GM	RB9	ctx-rh-superiorfrontal	superiorfrontal	G_front_sup	Ventral Attention	17Networks_7	SFG
+RB10	16.912651	2.236712	76.657681	n/a	RB	R	WM	RB10	Unknown	Unknown	Depth	Depth	Depth	OUT OF BRAIN
+RC1	9.039273	-29.356852	26.59979	n/a	RC	R	WM	RC1	Right-Cerebral-White-Matter	isthmuscingulate	S_pericallosal	Frontoparietal	17Networks_11	PMC
+RC2	9.554681	-32.827717	30.076661	n/a	RC	R	WM	RC2	Right-Cerebral-White-Matter	isthmuscingulate	S_subparietal	Default	17Networks_16	PMC
+RC3	10.07009	-36.298582	33.553533	n/a	RC	R	GM	RC3	ctx-rh-precuneus	precuneus	S_subparietal	Default	17Networks_16	PMC
+RC4	10.761717	-39.901245	37.155711	n/a	RC	R	WM	RC4	Right-Cerebral-White-Matter	precuneus	S_subparietal	Default	17Networks_11	PMC
+RC5	11.453345	-43.503909	40.757889	n/a	RC	R	WM	RC5	Right-Cerebral-White-Matter	Right-Cerebral-White-Matter	Depth	Depth	Depth	PMC
+RC6	11.778837	-47.011343	44.524597	n/a	RC	R	GM	RC6	ctx-rh-precuneus	precuneus	G_precuneus	Dorsal Attention	17Networks_11	PMC
+RC7	12.104329	-50.518778	48.291304	n/a	RC	R	WM	RC7	Unknown	Unknown	Depth	Depth	Depth	PMC
+RC8	12.354583	-53.946176	52.185208	n/a	RC	R	GM	RC8	ctx-rh-precuneus	precuneus	G_precuneus	Dorsal Attention	17Networks_6	PMC
+RC9	12.604843	-57.373579	56.079002	n/a	RC	R	WM	RC9	Right-Cerebral-White-Matter	Right-Cerebral-White-Matter	Depth	Depth	Depth	PMC
+RC10	13.037067	-60.735324	60.12825	n/a	RC	R	WM	RC10	Unknown	Unknown	Depth	Depth	Depth	IPS
+RC11	13.469292	-64.097068	64.177498	n/a	RC	R	GM	RC11	ctx-rh-superiorparietal	superiorparietal	S_intrapariet&P_trans	Dorsal Attention	17Networks_5	IPS
+RC12	13.912293	-67.57109	67.93528	n/a	RC	R	GM	RC12	ctx-rh-superiorparietal	superiorparietal	G_parietal_sup	Dorsal Attention	17Networks_5	SPL
+RD1	6.888279	-41.889029	23.712292	n/a	RD	R	WM	RD1	Right-Cerebral-White-Matter	isthmuscingulate	S_pericallosal	Default	17Networks_11	PMC
+RD2	8.979809	-43.856188	27.998484	n/a	RD	R	WM	RD2	Right-Cerebral-White-Matter	isthmuscingulate	S_subparietal	Default	17Networks_16	PMC
+RD3	11.071339	-45.823347	32.284676	n/a	RD	R	GM	RD3	ctx-rh-precuneus	precuneus	S_subparietal	Default	17Networks_16	PMC
+RD4	13.074568	-47.579482	36.664083	n/a	RD	R	GM	RD4	ctx-rh-precuneus	precuneus	S_subparietal	Default	17Networks_11	PMC
+RD5	15.077797	-49.335617	41.04349	n/a	RD	R	WM	RD5	Right-Cerebral-White-Matter	Right-Cerebral-White-Matter	Depth	Depth	Depth	IPS
+RD6	17.064138	-50.978353	45.638343	n/a	RD	R	WM	RD6	Right-Cerebral-White-Matter	Right-Cerebral-White-Matter	Depth	Depth	Depth	IPS
+RD7	19.05048	-52.621089	50.233197	n/a	RD	R	WM	RD7	Right-Cerebral-White-Matter	Right-Cerebral-White-Matter	Depth	Depth	Depth	IPS
+RD8	21.045283	-54.319751	54.849838	n/a	RD	R	WM	RD8	Right-Cerebral-White-Matter	superiorparietal	S_intrapariet&P_trans	Dorsal Attention	17Networks_5	IPS
+RD9	23.040086	-56.018413	59.466479	n/a	RD	R	WM	RD9	Right-Cerebral-White-Matter	superiorparietal	S_intrapariet&P_trans	Dorsal Attention	17Networks_5	SPL
+RD10	25.059087	-57.784535	63.935725	n/a	RD	R	GM	RD10	ctx-rh-superiorparietal	superiorparietal	G_parietal_sup	Dorsal Attention	17Networks_6	SPL
+RE1	7.257152	-48.083493	6.469817	n/a	RE	R	WM	RE1	Right-Cerebral-White-Matter	isthmuscingulate	S_pericallosal	FreeSurfer_Defined_Medial_Wall	FreeSurfer_Defined_Medial_Wall	PMC
+RE2	10.222004	-50.362493	10.064425	n/a	RE	R	GM	RE2	ctx-rh-precuneus	precuneus	G_cingul-Post-ventral	Default	17Networks_15	PMC
+RE3	13.186856	-52.641494	13.659033	n/a	RE	R	GM	RE3	ctx-rh-precuneus	precuneus	S_calcarine	Default	17Networks_15	CUNEUS
+RE4	16.100436	-54.760963	17.515939	n/a	RE	R	GM	RE4	ctx-rh-precuneus	precuneus	S_parieto_occipital	Default	17Networks_15	CUNEUS
+RE5	19.014016	-56.880432	21.372844	n/a	RE	R	WM	RE5	Right-Cerebral-White-Matter	precuneus	S_parieto_occipital	Default	17Networks_15	CUNEUS
+RE6	21.878156	-59.229264	25.033039	n/a	RE	R	WM	RE6	Right-Cerebral-White-Matter	Right-Cerebral-White-Matter	Depth	Depth	Depth	WHITE MATTER
+RE7	24.742296	-61.578095	28.693234	n/a	RE	R	WM	RE7	Right-Cerebral-White-Matter	Right-Cerebral-White-Matter	Depth	Depth	Depth	WHITE MATTER
+RE8	27.367618	-63.828463	32.34089	n/a	RE	R	WM	RE8	Right-Cerebral-White-Matter	superiorparietal	S_intrapariet&P_trans	Dorsal Attention	17Networks_5	IPS
+RE9	29.992941	-66.078831	35.988546	n/a	RE	R	WM	RE9	Right-Cerebral-White-Matter	superiorparietal	S_intrapariet&P_trans	Dorsal Attention	17Networks_5	AG
+RE10	32.733353	-68.714352	39.469087	n/a	RE	R	WM	RE10	Right-Cerebral-White-Matter	Right-Cerebral-White-Matter	Depth	Depth	Depth	AG
+RE11	35.47387	-71.349868	42.949632	n/a	RE	R	WM	RE11	Right-Cerebral-White-Matter	inferiorparietal	S_intrapariet&P_trans	Frontoparietal	17Networks_12	AG
+RE12	38.29551	-73.676508	46.597612	n/a	RE	R	GM	RE12	ctx-rh-inferiorparietal	inferiorparietal	G_pariet_inf-Angular	Frontoparietal	17Networks_13	AG

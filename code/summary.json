@@ -1,0 +1,14 @@
+{
+ "mode": "fhb",
+ "runs": 1,
+ "subjects": [
+  "sub-01"
+ ],
+ "n_subjects": 1,
+ "hours": 0.32657,
+ "rt_all": true,
+ "sourcedata_identical_after_header": true,
+ "max_rel_err_f32": 5.9599473128698694e-08,
+ "counted_as_timeseries": false,
+ "signal": "HFB 70-170 Hz power envelope, not voltage"
+}

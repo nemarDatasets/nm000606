@@ -1,0 +1,24 @@
+{
+  "TaskName": "mmr",
+  "TaskDescription": "MMR task: math, memory (autobiographical) and fact statements; press 1 if true, 2 if false (figshare 14675415 record text). Data = HFB power envelope epochs, NOT voltage.",
+  "SamplingFrequency": 500.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": {
+    "NotchButterworth": {
+      "Description": "zero-phase 3rd-order Butterworth band-stop 57-63, 117-123, 177-183 Hz"
+    },
+    "HFBEnvelope": {
+      "Description": "common average re-reference; Morlet wavelet power 70-170 Hz (10 Hz steps), each sample rescaled by the log ratio to the whole recording, averaged over 70-170 Hz, then zero-phase 4th-order Butterworth 0.1-1 Hz"
+    }
+  },
+  "HardwareFilters": "n/a",
+  "Manufacturer": "Nihon Kohden",
+  "ManufacturersModelName": "WEE-1200 (recorded at 1000 Hz; released at 500 Hz)",
+  "iEEGReference": "common average (applied by the authors before the envelope)",
+  "iEEGGround": "n/a",
+  "SEEGChannelCount": 170,
+  "ECOGChannelCount": 0,
+  "RecordingType": "epoched",
+  "EpochLength": 5.202,
+  "RecordingDuration": 1175.652
+}

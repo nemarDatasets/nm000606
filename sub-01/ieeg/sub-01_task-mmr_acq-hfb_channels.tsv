@@ -1,0 +1,171 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+LA1	SEEG	n/a	70	170	500.0	common average (before the envelope)	LA	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 1
+LA2	SEEG	n/a	70	170	500.0	common average (before the envelope)	LA	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 2
+LA3	SEEG	n/a	70	170	500.0	common average (before the envelope)	LA	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 3
+LA4	SEEG	n/a	70	170	500.0	common average (before the envelope)	LA	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 4
+LA5	SEEG	n/a	70	170	500.0	common average (before the envelope)	LA	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 5
+LA6	SEEG	n/a	70	170	500.0	common average (before the envelope)	LA	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 6
+LA7	SEEG	n/a	70	170	500.0	common average (before the envelope)	LA	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 7
+LA8	SEEG	n/a	70	170	500.0	common average (before the envelope)	LA	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 8
+LA9	SEEG	n/a	70	170	500.0	common average (before the envelope)	LA	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 9
+LA10	SEEG	n/a	70	170	500.0	common average (before the envelope)	LA	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 10
+LA11	SEEG	n/a	70	170	500.0	common average (before the envelope)	LA	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 11
+LA12	SEEG	n/a	70	170	500.0	common average (before the envelope)	LA	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 12
+LB1	SEEG	n/a	70	170	500.0	common average (before the envelope)	LB	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 13
+LB2	SEEG	n/a	70	170	500.0	common average (before the envelope)	LB	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 14
+LB3	SEEG	n/a	70	170	500.0	common average (before the envelope)	LB	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 15
+LB4	SEEG	n/a	70	170	500.0	common average (before the envelope)	LB	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 16
+LB5	SEEG	n/a	70	170	500.0	common average (before the envelope)	LB	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 17
+LB6	SEEG	n/a	70	170	500.0	common average (before the envelope)	LB	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 18
+LB7	SEEG	n/a	70	170	500.0	common average (before the envelope)	LB	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 19
+LB8	SEEG	n/a	70	170	500.0	common average (before the envelope)	LB	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 20
+LB9	SEEG	n/a	70	170	500.0	common average (before the envelope)	LB	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 21
+LB10	SEEG	n/a	70	170	500.0	common average (before the envelope)	LB	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 22
+LC1	SEEG	n/a	70	170	500.0	common average (before the envelope)	LC	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 23
+LC2	SEEG	n/a	70	170	500.0	common average (before the envelope)	LC	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 24
+LC3	SEEG	n/a	70	170	500.0	common average (before the envelope)	LC	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 25
+LC4	SEEG	n/a	70	170	500.0	common average (before the envelope)	LC	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 26
+LC5	SEEG	n/a	70	170	500.0	common average (before the envelope)	LC	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 27
+LC6	SEEG	n/a	70	170	500.0	common average (before the envelope)	LC	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 28
+LC7	SEEG	n/a	70	170	500.0	common average (before the envelope)	LC	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 29
+LC8	SEEG	n/a	70	170	500.0	common average (before the envelope)	LC	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 30
+empty1	SEEG	n/a	70	170	500.0	common average (before the envelope)	empty	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 31
+empty2	SEEG	n/a	70	170	500.0	common average (before the envelope)	empty	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 32
+LD1	SEEG	n/a	70	170	500.0	common average (before the envelope)	LD	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 33
+LD2	SEEG	n/a	70	170	500.0	common average (before the envelope)	LD	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 34
+LD3	SEEG	n/a	70	170	500.0	common average (before the envelope)	LD	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 35
+LD4	SEEG	n/a	70	170	500.0	common average (before the envelope)	LD	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 36
+LD5	SEEG	n/a	70	170	500.0	common average (before the envelope)	LD	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 37
+LD6	SEEG	n/a	70	170	500.0	common average (before the envelope)	LD	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 38
+LD7	SEEG	n/a	70	170	500.0	common average (before the envelope)	LD	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 39
+LD8	SEEG	n/a	70	170	500.0	common average (before the envelope)	LD	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 40
+LD9	SEEG	n/a	70	170	500.0	common average (before the envelope)	LD	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 41
+LD10	SEEG	n/a	70	170	500.0	common average (before the envelope)	LD	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 42
+LD11	SEEG	n/a	70	170	500.0	common average (before the envelope)	LD	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 43
+LD12	SEEG	n/a	70	170	500.0	common average (before the envelope)	LD	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 44
+LD13	SEEG	n/a	70	170	500.0	common average (before the envelope)	LD	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 45
+LD14	SEEG	n/a	70	170	500.0	common average (before the envelope)	LD	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 46
+LE1	SEEG	n/a	70	170	500.0	common average (before the envelope)	LE	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 47
+LE2	SEEG	n/a	70	170	500.0	common average (before the envelope)	LE	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 48
+LE3	SEEG	n/a	70	170	500.0	common average (before the envelope)	LE	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 49
+LE4	SEEG	n/a	70	170	500.0	common average (before the envelope)	LE	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 50
+LE5	SEEG	n/a	70	170	500.0	common average (before the envelope)	LE	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 51
+LE6	SEEG	n/a	70	170	500.0	common average (before the envelope)	LE	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 52
+LE7	SEEG	n/a	70	170	500.0	common average (before the envelope)	LE	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 53
+LE8	SEEG	n/a	70	170	500.0	common average (before the envelope)	LE	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 54
+LF1	SEEG	n/a	70	170	500.0	common average (before the envelope)	LF	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 55
+LF2	SEEG	n/a	70	170	500.0	common average (before the envelope)	LF	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 56
+LF3	SEEG	n/a	70	170	500.0	common average (before the envelope)	LF	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 57
+LF4	SEEG	n/a	70	170	500.0	common average (before the envelope)	LF	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 58
+LF5	SEEG	n/a	70	170	500.0	common average (before the envelope)	LF	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 59
+LF6	SEEG	n/a	70	170	500.0	common average (before the envelope)	LF	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 60
+LF7	SEEG	n/a	70	170	500.0	common average (before the envelope)	LF	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 61
+LF8	SEEG	n/a	70	170	500.0	common average (before the envelope)	LF	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 62
+LG1	SEEG	n/a	70	170	500.0	common average (before the envelope)	LG	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 63
+LG2	SEEG	n/a	70	170	500.0	common average (before the envelope)	LG	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 64
+LG3	SEEG	n/a	70	170	500.0	common average (before the envelope)	LG	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 65
+LG4	SEEG	n/a	70	170	500.0	common average (before the envelope)	LG	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 66
+LG5	SEEG	n/a	70	170	500.0	common average (before the envelope)	LG	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 67
+LG6	SEEG	n/a	70	170	500.0	common average (before the envelope)	LG	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 68
+LG7	SEEG	n/a	70	170	500.0	common average (before the envelope)	LG	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 69
+LG8	SEEG	n/a	70	170	500.0	common average (before the envelope)	LG	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 70
+LG9	SEEG	n/a	70	170	500.0	common average (before the envelope)	LG	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 71
+LG10	SEEG	n/a	70	170	500.0	common average (before the envelope)	LG	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 72
+LH1	SEEG	n/a	70	170	500.0	common average (before the envelope)	LH	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 73
+LH2	SEEG	n/a	70	170	500.0	common average (before the envelope)	LH	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 74
+LH3	SEEG	n/a	70	170	500.0	common average (before the envelope)	LH	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 75
+LH4	SEEG	n/a	70	170	500.0	common average (before the envelope)	LH	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 76
+LH5	SEEG	n/a	70	170	500.0	common average (before the envelope)	LH	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 77
+LH6	SEEG	n/a	70	170	500.0	common average (before the envelope)	LH	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 78
+LH7	SEEG	n/a	70	170	500.0	common average (before the envelope)	LH	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 79
+LH8	SEEG	n/a	70	170	500.0	common average (before the envelope)	LH	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 80
+LH9	SEEG	n/a	70	170	500.0	common average (before the envelope)	LH	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 81
+LH10	SEEG	n/a	70	170	500.0	common average (before the envelope)	LH	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 82
+LJ1	SEEG	n/a	70	170	500.0	common average (before the envelope)	LJ	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 83
+LJ2	SEEG	n/a	70	170	500.0	common average (before the envelope)	LJ	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 84
+LJ3	SEEG	n/a	70	170	500.0	common average (before the envelope)	LJ	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 85
+LJ4	SEEG	n/a	70	170	500.0	common average (before the envelope)	LJ	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 86
+LJ5	SEEG	n/a	70	170	500.0	common average (before the envelope)	LJ	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 87
+LJ6	SEEG	n/a	70	170	500.0	common average (before the envelope)	LJ	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 88
+LJ7	SEEG	n/a	70	170	500.0	common average (before the envelope)	LJ	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 89
+LJ8	SEEG	n/a	70	170	500.0	common average (before the envelope)	LJ	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 90
+LJ9	SEEG	n/a	70	170	500.0	common average (before the envelope)	LJ	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 91
+LJ10	SEEG	n/a	70	170	500.0	common average (before the envelope)	LJ	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 92
+empty3	SEEG	n/a	70	170	500.0	common average (before the envelope)	empty	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 93
+empty4	SEEG	n/a	70	170	500.0	common average (before the envelope)	empty	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 94
+LK1	SEEG	n/a	70	170	500.0	common average (before the envelope)	LK	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 95
+LK2	SEEG	n/a	70	170	500.0	common average (before the envelope)	LK	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 96
+LK3	SEEG	n/a	70	170	500.0	common average (before the envelope)	LK	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 97
+LK4	SEEG	n/a	70	170	500.0	common average (before the envelope)	LK	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 98
+LK5	SEEG	n/a	70	170	500.0	common average (before the envelope)	LK	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 99
+LK6	SEEG	n/a	70	170	500.0	common average (before the envelope)	LK	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 100
+LK7	SEEG	n/a	70	170	500.0	common average (before the envelope)	LK	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 101
+LK8	SEEG	n/a	70	170	500.0	common average (before the envelope)	LK	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 102
+LK9	SEEG	n/a	70	170	500.0	common average (before the envelope)	LK	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 103
+LK10	SEEG	n/a	70	170	500.0	common average (before the envelope)	LK	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 104
+LM1	SEEG	n/a	70	170	500.0	common average (before the envelope)	LM	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 105
+LM2	SEEG	n/a	70	170	500.0	common average (before the envelope)	LM	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 106
+LM3	SEEG	n/a	70	170	500.0	common average (before the envelope)	LM	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 107
+LM4	SEEG	n/a	70	170	500.0	common average (before the envelope)	LM	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 108
+LM5	SEEG	n/a	70	170	500.0	common average (before the envelope)	LM	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 109
+LM6	SEEG	n/a	70	170	500.0	common average (before the envelope)	LM	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 110
+LM7	SEEG	n/a	70	170	500.0	common average (before the envelope)	LM	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 111
+LM8	SEEG	n/a	70	170	500.0	common average (before the envelope)	LM	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 112
+LM9	SEEG	n/a	70	170	500.0	common average (before the envelope)	LM	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 113
+LM10	SEEG	n/a	70	170	500.0	common average (before the envelope)	LM	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 114
+LM11	SEEG	n/a	70	170	500.0	common average (before the envelope)	LM	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 115
+LM12	SEEG	n/a	70	170	500.0	common average (before the envelope)	LM	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 116
+RA1	SEEG	n/a	70	170	500.0	common average (before the envelope)	RA	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 117
+RA2	SEEG	n/a	70	170	500.0	common average (before the envelope)	RA	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 118
+RA3	SEEG	n/a	70	170	500.0	common average (before the envelope)	RA	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 119
+RA4	SEEG	n/a	70	170	500.0	common average (before the envelope)	RA	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 120
+RA5	SEEG	n/a	70	170	500.0	common average (before the envelope)	RA	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 121
+RA6	SEEG	n/a	70	170	500.0	common average (before the envelope)	RA	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 122
+RA7	SEEG	n/a	70	170	500.0	common average (before the envelope)	RA	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 123
+RA8	SEEG	n/a	70	170	500.0	common average (before the envelope)	RA	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 124
+RA9	SEEG	n/a	70	170	500.0	common average (before the envelope)	RA	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 125
+RA10	SEEG	n/a	70	170	500.0	common average (before the envelope)	RA	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 126
+RB1	SEEG	n/a	70	170	500.0	common average (before the envelope)	RB	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 127
+RB2	SEEG	n/a	70	170	500.0	common average (before the envelope)	RB	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 128
+RB3	SEEG	n/a	70	170	500.0	common average (before the envelope)	RB	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 129
+RB4	SEEG	n/a	70	170	500.0	common average (before the envelope)	RB	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 130
+RB5	SEEG	n/a	70	170	500.0	common average (before the envelope)	RB	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 131
+RB6	SEEG	n/a	70	170	500.0	common average (before the envelope)	RB	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 132
+RB7	SEEG	n/a	70	170	500.0	common average (before the envelope)	RB	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 133
+RB8	SEEG	n/a	70	170	500.0	common average (before the envelope)	RB	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 134
+RB9	SEEG	n/a	70	170	500.0	common average (before the envelope)	RB	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 135
+RB10	SEEG	n/a	70	170	500.0	common average (before the envelope)	RB	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 136
+RC1	SEEG	n/a	70	170	500.0	common average (before the envelope)	RC	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 137
+RC2	SEEG	n/a	70	170	500.0	common average (before the envelope)	RC	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 138
+RC3	SEEG	n/a	70	170	500.0	common average (before the envelope)	RC	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 139
+RC4	SEEG	n/a	70	170	500.0	common average (before the envelope)	RC	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 140
+RC5	SEEG	n/a	70	170	500.0	common average (before the envelope)	RC	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 141
+RC6	SEEG	n/a	70	170	500.0	common average (before the envelope)	RC	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 142
+RC7	SEEG	n/a	70	170	500.0	common average (before the envelope)	RC	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 143
+RC8	SEEG	n/a	70	170	500.0	common average (before the envelope)	RC	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 144
+RC9	SEEG	n/a	70	170	500.0	common average (before the envelope)	RC	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 145
+RC10	SEEG	n/a	70	170	500.0	common average (before the envelope)	RC	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 146
+RC11	SEEG	n/a	70	170	500.0	common average (before the envelope)	RC	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 147
+RC12	SEEG	n/a	70	170	500.0	common average (before the envelope)	RC	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 148
+RD1	SEEG	n/a	70	170	500.0	common average (before the envelope)	RD	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 149
+RD2	SEEG	n/a	70	170	500.0	common average (before the envelope)	RD	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 150
+RD3	SEEG	n/a	70	170	500.0	common average (before the envelope)	RD	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 151
+RD4	SEEG	n/a	70	170	500.0	common average (before the envelope)	RD	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 152
+RD5	SEEG	n/a	70	170	500.0	common average (before the envelope)	RD	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 153
+RD6	SEEG	n/a	70	170	500.0	common average (before the envelope)	RD	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 154
+RD7	SEEG	n/a	70	170	500.0	common average (before the envelope)	RD	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 155
+RD8	SEEG	n/a	70	170	500.0	common average (before the envelope)	RD	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 156
+RD9	SEEG	n/a	70	170	500.0	common average (before the envelope)	RD	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 157
+RD10	SEEG	n/a	70	170	500.0	common average (before the envelope)	RD	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 158
+RE1	SEEG	n/a	70	170	500.0	common average (before the envelope)	RE	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 159
+RE2	SEEG	n/a	70	170	500.0	common average (before the envelope)	RE	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 160
+RE3	SEEG	n/a	70	170	500.0	common average (before the envelope)	RE	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 161
+RE4	SEEG	n/a	70	170	500.0	common average (before the envelope)	RE	bad	release badChan (exclusion criteria)	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 162
+RE5	SEEG	n/a	70	170	500.0	common average (before the envelope)	RE	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 163
+RE6	SEEG	n/a	70	170	500.0	common average (before the envelope)	RE	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 164
+RE7	SEEG	n/a	70	170	500.0	common average (before the envelope)	RE	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 165
+RE8	SEEG	n/a	70	170	500.0	common average (before the envelope)	RE	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 166
+RE9	SEEG	n/a	70	170	500.0	common average (before the envelope)	RE	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 167
+RE10	SEEG	n/a	70	170	500.0	common average (before the envelope)	RE	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 168
+RE11	SEEG	n/a	70	170	500.0	common average (before the envelope)	RE	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 169
+RE12	SEEG	n/a	70	170	500.0	common average (before the envelope)	RE	good	n/a	HFB 70-170 Hz power envelope (log-ratio normalised, 0.1-1 Hz band-passed), NOT voltage; release channel 170

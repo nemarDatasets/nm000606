@@ -1,0 +1,30 @@
+{
+  "SpatialReference": "n/a (MNI coordinates as released; template not stated)",
+  "hemisphere": {
+    "Description": "hemisphere (release elinfo.LvsR)"
+  },
+  "tissue": {
+    "Description": "grey or white matter (release elinfo.WMvsGM)"
+  },
+  "FS_label": {
+    "Description": "electrode label in the FreeSurfer table (release elinfo.FS_label)"
+  },
+  "FS_vol": {
+    "Description": "FreeSurfer volumetric segmentation label (release elinfo.FS_vol)"
+  },
+  "Desikan_Killiany": {
+    "Description": "Desikan-Killiany atlas label (release elinfo)"
+  },
+  "Destrieux": {
+    "Description": "Destrieux atlas label (release elinfo)"
+  },
+  "Yeo7": {
+    "Description": "Yeo 7-network label (release elinfo)"
+  },
+  "Yeo17": {
+    "Description": "Yeo 17-network label (release elinfo)"
+  },
+  "region_label": {
+    "Description": "authors' region label (release elinfo.DK_long_josef)"
+  }
+}
