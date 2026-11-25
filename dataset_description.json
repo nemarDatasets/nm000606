@@ -1,5 +1,5 @@
 {
-  "Name": "MMR task HFB power envelopes, 1 patient (figshare 14675415) - private NEMAR copy, DERIVATIVE, band-power envelope not voltage, not counted as time series",
+  "Name": "Posteromedial cortex high-frequency broadband power envelopes during self-referential processing",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -28,5 +28,9 @@
       "Name": "dep1024c_conv.py",
       "Description": "wave -> BrainVision float32, trials back to back; tables as TSV. Code in code/."
     }
+  ],
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "Stanford University Institutional Review Board; written informed consent (doi:10.1073/pnas.2100522118, PMC8307613)."
   ]
 }

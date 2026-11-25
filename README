@@ -30,3 +30,7 @@ authorised for this copy.
   personal), per-sample bad-index lists and the per-channel copies of `trialinfo` (`trialinfo_all`).
 - The release MAT itself (it contains the MRI volume). Everything kept is listed in
   sourcedata/figshare-14675415/iEEG_data_fields.json.
+
+## Ethics
+
+Stanford University Institutional Review Board; written informed consent (doi:10.1073/pnas.2100522118, PMC8307613).
