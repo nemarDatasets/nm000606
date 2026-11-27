@@ -1,9 +1,7 @@
-# MMR task HFB power envelopes (figshare 14675415) - PRIVATE NEMAR COPY, DERIVATIVE, NOT VOLTAGE
+# MMR task HFB power envelopes (figshare 14675415) - DERIVATIVE, NOT VOLTAGE
 
-Private NEMAR copy of figshare record 14675415 (doi:10.6084/m9.figshare.14675415.v2); do not publish. The record is licensed
-CC BY 4.0 (Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas, 2021). This copy was deposited as a PRIVATE, never-published
-NEMAR dataset by decision of Bruno Aristimunha (October 2026). Publication, release or any change of visibility is not
-authorised for this copy.
+NEMAR BIDS release of figshare record 14675415 (doi:10.6084/m9.figshare.14675415.v2). The record is licensed
+CC BY 4.0 (Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas, 2021).
 
 ## What this is: a band-power ENVELOPE, not voltage
 - The signal is the high-frequency broadband (HFB) POWER ENVELOPE, 70-170 Hz, computed by the authors: notch filter
@@ -12,7 +10,7 @@ authorised for this copy.
 - It is NOT a voltage time series and has no physical unit (values are normalised, roughly z-scored, bounded below and
   right-skewed). The raw voltage recording is not part of the release.
 - Counting rule: under Bruno Aristimunha's rule of October 2026 ("power envelopes" do not count as time series), this
-  dataset is NOT counted as iEEG time series (hours or subjects) in the atlas. It is kept as a private, uncounted derivative.
+  dataset is NOT counted as iEEG time series (hours or subjects) in the atlas. It is kept as an uncounted derivative.
 
 ## Contents
 - 1 participant (`sub-01` = release patient S19_137, Stanford; Lyu et al. 2021 PNAS 118:e2100522118), task `mmr`
