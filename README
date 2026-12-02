@@ -32,3 +32,16 @@ CC BY 4.0 (Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas, 2021).
 ## Ethics
 
 Stanford University Institutional Review Board; written informed consent (doi:10.1073/pnas.2100522118, PMC8307613).
+
+## Citation and contact
+
+Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas. "MMR task HFB power envelopes (figshare 14675415) - DERIVATIVE, NOT VOLTAGE". https://figshare.com/articles/dataset/14675415. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Stanford University Institutional Review Board; written informed consent (doi:10.1073/pnas.2100522118, PMC8307613)..
+
+## At a glance
+
+- 1 participant(s); task(s): mmr (conversion is signal-identical; details in Conversion below).
