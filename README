@@ -1,4 +1,4 @@
-# MMR task HFB power envelopes (figshare 14675415) - DERIVATIVE, NOT VOLTAGE
+# MMR task high-frequency-band (HFB) power envelopes (derivative, not raw iEEG voltage)
 
 NEMAR BIDS release of figshare record 14675415 (doi:10.6084/m9.figshare.14675415.v2). The record is licensed
 CC BY 4.0 (Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas, 2021).
@@ -35,13 +35,13 @@ Stanford University Institutional Review Board; written informed consent (doi:10
 
 ## Citation and contact
 
-Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas. "MMR task HFB power envelopes (figshare 14675415) - DERIVATIVE, NOT VOLTAGE". https://figshare.com/articles/dataset/14675415. This deposit is a signal-identical BIDS conversion of that release.
+Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas. "MMR task high-frequency-band (HFB) power envelopes (derivative, not raw iEEG voltage)". https://figshare.com/articles/dataset/14675415. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: Stanford University Institutional Review Board; written informed consent (doi:10.1073/pnas.2100522118, PMC8307613)..
+- Licence recorded for this deposit: CC-BY-4.0. (verified open license matching the upstream source record).
+- Ethics approvals recorded in dataset_description.json: Stanford University Institutional Review Board; written informed consent (doi:10.1073/pnas.2100522118, PMC8307613).
 
 ## At a glance
 
-- 1 participant(s); task(s): mmr (conversion is signal-identical; details in Conversion below).
+- 1 participant(s); task(s): mmr (signal-identical BIDS conversion).

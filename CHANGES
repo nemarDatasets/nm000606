@@ -1,3 +1,6 @@
+1.0.3 2026-12-02
+  - Remove Figshare numeric record label from Name while retaining derivative HFB-envelope distinction; preserve exact v2 DOI 10.6084/m9.figshare.14675415.v2; clean README license and conversion notes.
+
 1.0.2 2026-12-02
   - Enrichment: Name 'Posteromedial cortex high-frequency broadband power envelopes during self-referential processing' -> author title.
   - Enrichment: SourceDatasets DOI bare.
