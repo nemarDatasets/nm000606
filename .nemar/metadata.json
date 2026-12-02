@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Posteromedial cortex high-frequency broadband power envelopes during self-referential processing",
-  "description": "Derived high-frequency broadband (70-170 Hz) power envelopes from intracranial EEG recorded in one patient during a self-referential task (math, autobiographical-memory and fact statements with true/false responses). The data comprise 226 trial epochs across 170 channels sampled at 500 Hz, with electrode MNI coordinates and anatomical labels, focused on posteromedial cortex. The signal is a normalised power envelope rather than a voltage time series, derived from a public figshare release.",
-  "methods_description": "The authors' pipeline applied notch filtering, common-average re-referencing, and Morlet wavelet power estimation at 70-170 Hz in 10 Hz steps. Power was rescaled by the log ratio to the whole recording, averaged across frequencies, and band-passed at 0.1-1 Hz. Epochs span -0.2 to 5.0 s around statement onset at 500 Hz and were converted to BrainVision float32 format.",
+  "title": "MMR task HFB power envelopes (figshare 14675415) - DERIVATIVE, NOT VOLTAGE",
+  "description": "A BIDS derivative release of high-frequency broadband (70-170 Hz) power envelopes from intracranial EEG recorded in one epilepsy patient at Stanford during a memory/math/self-referential statement task (MMR). It contains 226 trial epochs across 170 channels at 500 Hz, time-locked to statement onset, with electrode MNI coordinates and trial metadata. The signal is a normalized band-power envelope, not a voltage time series; the raw voltage recordings are not included.",
+  "methods_description": "The authors' pipeline applied notch filtering, common-average re-referencing, and Morlet wavelet power at 70-170 Hz in 10 Hz steps. Each sample was rescaled by its log ratio to the whole recording, averaged across frequencies, and band-passed at 0.1-1 Hz. Epochs span -0.2 to 5.0 s around statement onset at 500 Hz. Participants judged math, autobiographical-memory and fact statements as true or false.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,18 +23,18 @@
       "term": "high-frequency broadband power"
     },
     {
-      "term": "posteromedial cortex"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "self-referential processing"
     },
     {
-      "term": "power envelope"
+      "term": "autobiographical memory"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "posteromedial cortex"
     }
   ],
   "related_identifiers": [
@@ -46,7 +46,7 @@
     {
       "identifier": "10.1073/pnas.2100522118",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000606",
@@ -77,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "42475d57205bcd53d67329dd0292cd08bc099ae6a9a7761fc6c83895c98faec2"
+  "source_hash": "2bca172ded8369a1d2fec14647e4d63f3a58a75f70c17b632adc0a1d440176d4"
 }
