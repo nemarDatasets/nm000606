@@ -35,7 +35,7 @@ Stanford University Institutional Review Board; written informed consent (doi:10
 
 ## Citation and contact
 
-Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas. "MMR task high-frequency-band (HFB) power envelopes (derivative, not raw iEEG voltage)". https://figshare.com/articles/dataset/14675415. This deposit is a signal-identical BIDS conversion of that release.
+Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas. "MMR task high-frequency-band (HFB) power envelopes (derivative, not raw iEEG voltage)". https://figshare.com/articles/dataset/14675415.
 
 ## Licence and ethics status (2026-12-02)
 
@@ -44,4 +44,4 @@ Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas. "MMR task high-frequency-ban
 
 ## At a glance
 
-- 1 participant(s); task(s): mmr (signal-identical BIDS conversion).
+- 1 participant(s); task(s): mmr (lossless BIDS conversion).
