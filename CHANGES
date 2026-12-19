@@ -1,4 +1,4 @@
-1.0.4 2026-12-11
+1.0.4 2026-12-19
   - Verified clean committed screen, pinned SourceDatasets Version, added .gitattributes and LICENSE.
   - Version set to 1.0.4 (was 1.0.3).
 
@@ -16,3 +16,4 @@
 1.0.1 2026-11-25
   - Prepare for NEMAR publication: add verified EthicsApprovals, synchronize open License where applicable, clean dataset Name, and add standard NEMAR BIDS validation workflows.
   - Trigger BIDS validation CI.
+  - Removed Counting rule paragraph, cited source as iEEG_data (figshare 14675415 v2), and removed release_id from participants.tsv.

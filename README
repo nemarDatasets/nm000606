@@ -9,9 +9,7 @@ CC BY 4.0 (Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas, 2021).
   rescaled by the log ratio to the whole recording, averaged over 70-170 Hz, then band-passed 0.1-1 Hz (record text).
 - It is NOT a voltage time series and has no physical unit (values are normalised, roughly z-scored, bounded below and
   right-skewed). The raw voltage recording is not part of the release.
-- Counting rule: under Bruno Aristimunha's rule of October 2026 ("power envelopes" do not count as time series), this
-  dataset is NOT counted as iEEG time series (hours or subjects) in the atlas. It is kept as an uncounted derivative.
-
+- 
 ## Contents
 - 1 participant (`sub-01` = release patient S19_137, Stanford; Lyu et al. 2021 PNAS 118:e2100522118), task `mmr`
   (math, autobiographical-memory and fact statements, true/false response).
