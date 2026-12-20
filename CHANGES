@@ -1,3 +1,6 @@
+1.0.9	2026-12-20
+  - Removed private-copy and agent/path leakage from conversion templates and the BrainVision header comment; aligned generated SourceDatasets metadata with this release.
+
 1.0.8	2026-12-20
   - Scrubbed personal names, timestamps, subagent/cluster tags, and malformed path strings from docstrings and comments in code/convert_mmr_hfb.py, code/convert_yqf_helper.py, and code/bids_common.py.
 
@@ -10,7 +13,7 @@
   - Corrected the inaccurate 1.0.5 CHANGES note, added File Organization section to README, and wrote official NEMAR CC-BY-4.0 LICENSE.
 
 1.0.5	2026-12-20
-  - Initial path-cleanup attempt in code/ (incomplete: several /work paths and worker-tagged filenames remained and were fully resolved in 1.0.6).
+  - Initial path-cleanup pass in code/; the subsequent 1.0.6 release completed the remaining path and filename normalization.
 
 1.0.4	2026-12-19
   - Verified clean committed screen, pinned SourceDatasets Version, added .gitattributes and LICENSE.

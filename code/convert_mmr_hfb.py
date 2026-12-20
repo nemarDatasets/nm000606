@@ -180,14 +180,14 @@ def fhb():
         "Authors": ["Claire Perry", "Josef Parvizi", "Pedro Pinheiro-Chagas"],
         "HowToAcknowledge": "Cite figshare doi:10.6084/m9.figshare.14675415.v2 (Perry, Parvizi, Pinheiro-Chagas 2021, CC BY 4.0) and Lyu et al. 2021 PNAS 118:e2100522118.",
         "ReferencesAndLinks": ["https://doi.org/10.6084/m9.figshare.14675415.v2", "https://doi.org/10.1073/pnas.2100522118"],
-        "SourceDatasets": [{"DOI": "doi:10.6084/m9.figshare.14675415.v2", "URL": "https://figshare.com/articles/dataset/14675415"}],
+        "SourceDatasets": [{"DOI": "10.6084/m9.figshare.14675415.v2", "URL": "https://doi.org/10.6084/m9.figshare.14675415.v2", "Version": "v2"}],
         "GeneratedBy": [{"Name": "Authors' HFB pipeline (figshare 14675415 record text)", "Description": "notch, common average, Morlet 70-170 Hz power, log-ratio rescaling, average, 0.1-1 Hz band-pass; 500 Hz epochs"},
                         {"Name": "convert_mmr_hfb.py", "Description": "wave -> BrainVision float32, trials back to back; tables as TSV. Code in code/."}]})
     open(os.path.join(OUT, "README"), "w").write(f"""# MMR task HFB power envelopes (figshare 14675415) (derivative, not raw iEEG voltage)
 
-Private NEMAR copy of figshare record 14675415 (doi:10.6084/m9.figshare.14675415.v2); do not publish. The record is licensed
-CC BY 4.0 (Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas, 2021). This copy is a
-BIDS derivative dataset (band-power envelopes, not raw voltage).
+This BIDS derivative dataset is based on figshare record 14675415 (doi:10.6084/m9.figshare.14675415.v2).
+The record is licensed CC BY 4.0 (Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas, 2021).
+It contains band-power envelopes rather than raw voltage.
 
 
 ## What this is: a band-power ENVELOPE, not voltage

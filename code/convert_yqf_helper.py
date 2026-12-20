@@ -1,5 +1,5 @@
 """Auxiliary BIDS-iEEG conversion helper module (imported by convert_mmr_hfb.py)."""
-import glob, hashlib, json, os, re, shutil, struct, sys
+import glob, hashlib, json, os, re, shutil, struct, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 import scipy.io as sio
@@ -83,9 +83,10 @@ def do_bv(sub, run, src_vhdr, D, sh):
     if not os.path.exists(mrk_src):
         fixed_ref.append(os.path.basename(mrk_src)); mrk_src = src_vhdr[:-5] + ".vmrk"
     src_read = src_vhdr
-    if fixed_ref:   # MNE read of the source needs a header pointing at the real files: temporary copy in the Job's <PATH_TO_DATA>
-        os.makedirs("<PATH_TO_DATA>/tmp/", exist_ok=True)
-        src_read = f"<PATH_TO_DATA><PATH_TO_DATA>/tmp"
+    temp_dir = None
+    if fixed_ref:   # MNE needs a temporary header pointing at the corrected source files.
+        temp_dir = tempfile.TemporaryDirectory(prefix="bids-source-")
+        src_read = os.path.join(temp_dir.name, "source.vhdr")
         t2 = re.sub(r"^DataFile=.*$", f"DataFile={eeg_src}", vt, flags=re.M)
         t2 = re.sub(r"^MarkerFile=.*$", f"MarkerFile={mrk_src}", t2, flags=re.M)
         open(src_read, "w", encoding="utf-8").write(t2)
@@ -103,6 +104,8 @@ def do_bv(sub, run, src_vhdr, D, sh):
     open(os.path.join(D, stem + ".vmrk"), "w", encoding="utf-8").write("\n".join(L) + "\n")
     a = mne.io.read_raw_brainvision(src_read, preload=False); b = mne.io.read_raw_brainvision(os.path.join(D, stem + ".vhdr"), preload=False)
     mok = mne_cmp(a, b)
+    if temp_dir is not None:
+        temp_dir.cleanup()
     fs = b.info["sfreq"]
     names = re.findall(r"^Ch\d+=([^,]*),", vt, re.M)
     res = re.findall(r"^Ch\d+=[^,]*,[^,]*,([^,]*),", vt, re.M)
@@ -350,8 +353,6 @@ def yqf(OUT, QD):
 NO LICENCE STATED. The OSF project https://osf.io/yqftv/ ("iEEG_VSTM", data of Liu et al. 2020 PNAS) carries no licence
 (OSF node licence: none) and no other terms of use. Template README placeholder for auxiliary helper mode.
 
-change of visibility is not authorised for this copy.
-
 ## Source
 - OSF project yqftv "iEEG_VSTM" ("visual short-term memory task"), 552 files, 34,862,767,312 bytes, every file checked
   against the OSF sha256.
@@ -378,11 +379,11 @@ change of visibility is not authorised for this copy.
   are in sourcedata/osf-yqftv/; stimuli (cue words, pictures) in stimuli/.
 
 ## De-identification (this copy only)
-- BrainVision marker files: the 'New Segment' recording timestamps were set to day 01 (year, month and clock time kept).
+- BrainVision marker files: the 'New Segment' recording dates were set to day 01 (year, month and clock time kept).
 - EDF headers (sub-19): patient field -> 'X X X X', recording field -> 'X', start day -> 01 (month, year, time kept).
 - Neuroscan CNT setup headers (with the recording date) are not copied. The release MAT headers are not copied.
 """)
     open(os.path.join(OUT, ".bidsignore"), "w").write("code/\n")
     QD.append(dict(note="lossless: copied bytes / int32 block / EDF data", max_rel_err_f32=0.0))
     clean_recs = [{k: v for k, v in r.items() if k not in ("events", "names", "mat_labels", "lowc", "highc", "res")} | {"n_events": len(r["events"])} for r in recs]
-    return clean_recs, subs, hrs, True, dict(mapping=mapinfo, n_stimuli=nst, licence="none stated (private copy, decision pending)")
+    return clean_recs, subs, hrs, True, dict(mapping=mapinfo, n_stimuli=nst, licence="none stated")

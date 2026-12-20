@@ -1,5 +1,5 @@
 Brain Vision Data Exchange Header File Version 1.0
-; dep1024c_conv.py fhb: figshare 14675415 iEEG_data.wave = HFB 70-170 Hz POWER ENVELOPE (not voltage), float32
+; HFB 70-170 Hz power envelope (not voltage), float32
 
 [Common Infos]
 Codepage=UTF-8

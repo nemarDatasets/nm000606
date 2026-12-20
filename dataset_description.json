@@ -30,7 +30,7 @@
       "Description": "wave -> BrainVision float32, trials back to back; tables as TSV. Code in code/."
     }
   ],
-  "Version": "1.0.8",
+  "Version": "1.0.9",
   "EthicsApprovals": [
     "Stanford University Institutional Review Board; written informed consent (doi:10.1073/pnas.2100522118, PMC8307613)."
   ]

@@ -11,9 +11,9 @@ CC BY 4.0 (Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas, 2021).
   right-skewed). The raw voltage recording is not part of the release.
 
 ## Contents
-- 1 participant (`sub-01` = release patient S19_137, Stanford; Lyu et al. 2021 PNAS 118:e2100522118), task `mmr`
+- Subjects: 1 participant (`sub-01` = release patient S19_137, Stanford); sessions: none (no session labels); task `mmr`
   (math, autobiographical-memory and fact statements, true/false response).
-- One run `acq-hfb`: 226 trial epochs x 170 channels x 2601 samples at 500 Hz (epoch -0.2 to 5.0 s around the
+- Recordings: 1 (`sub-01_task-mmr_acq-hfb_ieeg`), with 170 channels at 500 Hz; 226 trial epochs x 2601 samples (epoch -0.2 to 5.0 s around the
   statement onset), written back to back (0.327 h of epochs; discontinuous at every trial boundary). `events.tsv` gives
   each epoch, its stimulus onset and the non-identifying trial columns of the release `trialinfo` table.
 - Values: float32 of the release float64 (max relative error 5.96e-08, code/precision_report.json).
@@ -44,11 +44,11 @@ Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas (2021). "iEEG_data". figshare
 
 - 1 participant(s); task(s): mmr (BIDS conversion; values stored as float32).
 
-## File Organization
+## Directory/File Layout
 
-- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`: Top-level BIDS metadata, release notes, and official CC-BY-4.0 license.
-- `participants.tsv`, `participants.json`: Participant table (`sub-01`).
-- `sub-01/ieeg/`: Single continuous-concatenated BrainVision HFB power-envelope recording (`170` channels, `500 Hz`), sidecar JSON, `channels.tsv`, `events.tsv`, `electrodes.tsv`, and `coordsystem.json`.
-- `code/`: Conversion scripts (`convert_mmr_hfb.py`, `bids_common.py`, `convert_yqf_helper.py`), path documentation (`PATHS.md`), and conversion verification JSON reports.
-- `sourcedata/figshare-14675415/`: Non-identifying source metadata tables (`elinfo` TSV and `iEEG_data_fields.json`).
-- `derivatives/neuralreport/`: Automated quality-control summaries.
+- Top level: `.bidsignore`, `.gitattributes`, `.gitignore`, `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.json`, and `participants.tsv`.
+- `sub-01/ieeg/`: `sub-01_space-Other_coordsystem.json`, `sub-01_space-Other_electrodes.json`, `sub-01_space-Other_electrodes.tsv`, `sub-01_task-mmr_acq-hfb_channels.tsv`, `sub-01_task-mmr_acq-hfb_events.json`, `sub-01_task-mmr_acq-hfb_events.tsv`, `sub-01_task-mmr_acq-hfb_ieeg.eeg`, `sub-01_task-mmr_acq-hfb_ieeg.json`, `sub-01_task-mmr_acq-hfb_ieeg.vhdr`, and `sub-01_task-mmr_acq-hfb_ieeg.vmrk`.
+- `code/`: `PATHS.md`, `README.md`, `bids_common.py`, `convert_mmr_hfb.py`, `convert_yqf_helper.py`, `conversion_report.json`, `precision_report.json`, and `summary.json`.
+- `sourcedata/figshare-14675415/`: `elinfo.tsv` and `iEEG_data_fields.json`.
+- `derivatives/neuralreport/`: `README.md`, `dataset_description.json`, `report.html`, and `summary.json`.
+- `.nemar/`: `metadata.json`; `.github/workflows/`: `bids-validation.yml`, `pr-merge.yml`, and `version-check.yml`.
