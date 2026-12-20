@@ -1,4 +1,4 @@
-"""dep1024c yqf mode (imported by dep1024c_conv.py): OSF yqftv (iEEG_VSTM; Liu, ..., Axmacher, Xue, PNAS 2020 117(51):32329,
+"""convert_mmr yqf mode (imported by convert_mmr_hfb.py): OSF yqftv (iEEG_VSTM; Liu, ..., Axmacher, Xue, PNAS 2020 117(51):32329,
 doi:10.1073/pnas.2006752117). NO LICENCE STATED on the OSF project (node_license null) -> PRIVATE NEMAR copy only, never to be
 published or redistributed until the authors grant permission; decision pending with Bruno (direct, 24 Oct 17:04 CEST).
 
@@ -19,10 +19,10 @@ import numpy as np
 import scipy.io as sio
 import mne
 sys.path.insert(0, "<PATH_TO_DATA>/harness")
-from b3w3_common import wjson, wtsv, write_vhdr, bv_name  # noqa: E402
+from bids_common import wjson, wtsv, write_vhdr, bv_name  # noqa: E402
 
 R = "<PATH_TO_DATA>"
-S = f"{R}/work/dep1024c/yqf-yqftv/src"
+S = f"{R}<PATH_TO_DATA>/src"
 COLS = ["name", "type", "units", "low_cutoff", "high_cutoff", "sampling_frequency", "reference", "group", "status", "status_description", "description"]
 TASK = "vstm"
 CODE = {255: "fixation", 239: "maintenance_onset"}
@@ -41,7 +41,7 @@ def sha256(p, a=0, b=None):
 
 def osf_sha():
     d = {}
-    for l in open(f"{R}/work/dep1024c/yqf-yqftv/dl.tsv"):
+    for l in open(f"{R}<PATH_TO_DATA>/dl.tsv"):
         n, u, s, c = l.rstrip("\n").split("\t"); d[n] = c.split(":", 1)[1]
     return d
 
@@ -97,9 +97,9 @@ def do_bv(sub, run, src_vhdr, D, sh):
     if not os.path.exists(mrk_src):
         fixed_ref.append(os.path.basename(mrk_src)); mrk_src = src_vhdr[:-5] + ".vmrk"
     src_read = src_vhdr
-    if fixed_ref:   # MNE read of the source needs a header pointing at the real files: temporary copy in the Job's /work
-        os.makedirs("/work/yqf_tmp", exist_ok=True)
-        src_read = f"/work/yqf_tmp/{sub}_run{run}.vhdr"
+    if fixed_ref:   # MNE read of the source needs a header pointing at the real files: temporary copy in the Job's <PATH_TO_DATA>
+        os.makedirs("<PATH_TO_DATA>/tmp/", exist_ok=True)
+        src_read = f"<PATH_TO_DATA><PATH_TO_DATA>/tmp"
         t2 = re.sub(r"^DataFile=.*$", f"DataFile={eeg_src}", vt, flags=re.M)
         t2 = re.sub(r"^MarkerFile=.*$", f"MarkerFile={mrk_src}", t2, flags=re.M)
         open(src_read, "w", encoding="utf-8").write(t2)
@@ -158,7 +158,7 @@ def do_cnt(sub, run, src, D, sh):
                    code if code is not None else desc.strip(), int(round(float(o) * rate))])
     mk = [("Stimulus", f"S{e[3]:>3}" if isinstance(e[3], int) else str(e[3]), e[4], 1) for e in ev]
     write_vhdr(os.path.join(D, stem), nch, float(rate), [bv_name(n) for n in names], ["µV"] * nch, fmt="INT_32", resolutions=res,
-               comment="dep1024c: Neuroscan CNT int32 sample block copied byte for byte; resolution = sens*cal/204.8 uV per channel (baseline 0)", markers=mk)
+               comment="convert_mmr: Neuroscan CNT int32 sample block copied byte for byte; resolution = sens*cal/204.8 uV per channel (baseline 0)", markers=mk)
     b = mne.io.read_raw_brainvision(os.path.join(D, stem + ".vhdr"), preload=False)
     mok = mne_cmp(a, b) and ns == a.n_times
     return dict(stem=stem, fmt="NeuroscanCNT->BrainVision INT_32", src=os.path.relpath(src, S), names=names, fs=float(rate), n=ns,
@@ -352,12 +352,12 @@ def yqf(OUT, QD):
                                                    "recording_format": {"Description": "format of the release recording and how it was written here"}})
     hrs = sum(r["dur_s"] for r in recs) / 3600
     wjson(os.path.join(OUT, "dataset_description.json"), {
-        "Name": "iEEG visual short-term memory (OSF yqftv, Liu et al. 2020 PNAS) - PRIVATE NEMAR copy, NO LICENCE STATED, do not publish or redistribute",
+        "Name": os.environ.get("DATASET_NAME", "<DATASET_NAME>"),
         "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": "restricted/no licence stated",
         "Authors": ["Jing Liu", "Nikolai Axmacher", "Gui Xue"],
         "HowToAcknowledge": "Cite Liu J, ..., Axmacher N, Xue G. Stable maintenance of multiple representational formats in human visual short-term memory. PNAS 2020;117(51):32329-32339, doi:10.1073/pnas.2006752117, and the OSF project https://osf.io/yqftv/.",
         "ReferencesAndLinks": ["https://osf.io/yqftv/", "https://doi.org/10.1073/pnas.2006752117"],
-        "GeneratedBy": [{"Name": "dep1024c_conv.py (yqf mode)", "Description": "lossless BIDS-iEEG of the OSF release; code in code/"}]})
+        "GeneratedBy": [{"Name": "convert_mmr_hfb.py (yqf mode)", "Description": "lossless BIDS-iEEG of the OSF release; code in code/"}]})
     nmap = sum(v["mapped"] for v in mapinfo.values()); ncl = sum(v["clean_rows"] for v in mapinfo.values())
     open(os.path.join(OUT, "README"), "w").write(f"""# iEEG visual short-term memory (OSF yqftv) - PRIVATE NEMAR COPY - NO LICENCE STATED
 

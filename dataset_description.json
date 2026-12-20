@@ -26,11 +26,11 @@
       "Description": "notch, common average, Morlet 70-170 Hz power, log-ratio rescaling, average, 0.1-1 Hz band-pass; 500 Hz epochs"
     },
     {
-      "Name": "dep1024c_conv.py",
+      "Name": "convert_mmr_hfb.py",
       "Description": "wave -> BrainVision float32, trials back to back; tables as TSV. Code in code/."
     }
   ],
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "EthicsApprovals": [
     "Stanford University Institutional Review Board; written informed consent (doi:10.1073/pnas.2100522118, PMC8307613)."
   ]

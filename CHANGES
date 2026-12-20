@@ -1,14 +1,19 @@
-1.0.5	2026-12-20
-  - Replaced remaining hardcoded local paths in code/*.py with <PATH_TO_DATA> placeholders.
+1.0.6	2026-12-20
+  - Replaced all remaining /work and cluster paths in code/ with <PATH_TO_DATA> placeholders.
+  - Renamed conversion scripts neutrally (code/convert_mmr_hfb.py, code/convert_yqf_helper.py, code/bids_common.py), updated dataset_description.json GeneratedBy, code/README.md, and code/PATHS.md, and aligned hardcoded dataset Name.
+  - Corrected the inaccurate 1.0.5 CHANGES note, added File Organization section to README, and wrote official NEMAR CC-BY-4.0 LICENSE.
 
-1.0.4 2026-12-19
+1.0.5	2026-12-20
+  - Initial path-cleanup attempt in code/ (incomplete: several /work paths and worker-tagged filenames remained and were fully resolved in 1.0.6).
+
+1.0.4	2026-12-19
   - Verified clean committed screen, pinned SourceDatasets Version, added .gitattributes and LICENSE.
   - Version set to 1.0.4 (was 1.0.3).
 
-1.0.3 2026-12-02
+1.0.3	2026-12-02
   - Remove Figshare numeric record label from Name while retaining derivative HFB-envelope distinction; preserve exact v2 DOI 10.6084/m9.figshare.14675415.v2; clean README license and conversion notes.
 
-1.0.2 2026-12-02
+1.0.2	2026-12-02
   - Enrichment: Name 'Posteromedial cortex high-frequency broadband power envelopes during self-referential processing' -> author title.
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
@@ -16,7 +21,7 @@
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
 
-1.0.1 2026-11-25
+1.0.1	2026-11-25
   - Prepare for NEMAR publication: add verified EthicsApprovals, synchronize open License where applicable, clean dataset Name, and add standard NEMAR BIDS validation workflows.
   - Trigger BIDS validation CI.
   - Removed Counting rule paragraph, cited source as iEEG_data (figshare 14675415 v2), and removed release_id from participants.tsv.

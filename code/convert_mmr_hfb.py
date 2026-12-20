@@ -1,4 +1,4 @@
-"""dep1024c (yqftv-fig-gc-1024, subagent dd466e9c; Bruno direct 24 Oct 17:04 CEST "private, and then, later we decide... i don't
+"""convert_mmr (yqftv-fig-gc-1024, subagent dd466e9c; Bruno direct 24 Oct 17:04 CEST "private, and then, later we decide... i don't
 [think] power envelopes count as time series"): two PRIVATE, never-published NEMAR deposits.
 
 Modes:
@@ -7,17 +7,17 @@ Modes:
   yqf : OSF yqftv (iEEG_VSTM; Liu, ..., Axmacher, Xue, PNAS 2020 doi:10.1073/pnas.2006752117; NO LICENCE STATED) -> raw
         BIDS-iEEG, lossless: BrainVision .eeg bytes copied unchanged; Neuroscan .cnt -> BrainVision INT_16/INT_32 with the
         file's own per-channel resolution (stored integers kept); EDF copied with a de-identified header.
-Usage: python dep1024c_conv.py <mode> <out_tree>     Prints CONVERT_DONE when every run reads back exactly.
+Usage: python convert_mmr_hfb.py <mode> <out_tree>     Prints CONVERT_DONE when every run reads back exactly.
 """
 import glob, hashlib, json, os, re, shutil, struct, sys
 
 import numpy as np
 
 R = "<PATH_TO_DATA>"
-W = f"{R}/work/dep1024c"
+W = f"{R}<PATH_TO_DATA>"
 sys.path.insert(0, f"{R}/harness")
 sys.path.insert(0, f"{R}/pylib_matio")
-from b3w3_common import wjson, wtsv, write_vhdr, scrub_mat_header, add_electrodes_na, bv_name  # noqa: E402
+from bids_common import wjson, wtsv, write_vhdr, scrub_mat_header, add_electrodes_na, bv_name  # noqa: E402
 import mne  # noqa: E402
 
 mne.set_log_level("ERROR")
@@ -70,7 +70,7 @@ def fhb():
     Withheld: `volumes` (256^3 head/brain MRI volume, may show the face), `cortex` meshes, recording block file names,
     absolute StimulusOnsetTime, autobiographical statement texts (wlist of condNames 'autobio')."""
     import matio
-    P = f"{R}/work/dep1024a/fig-14675415/src/iEEG_data.mat"
+    P = f"{R}<PATH_TO_DATA>/iEEG_data.mat"
     S = matio.load_from_mat(P)["iEEG_data"]
     g = lambda k: S[k].flat[0] if isinstance(S[k], np.ndarray) and S[k].dtype == object else S[k]
     wave = np.asarray(g("wave"), dtype=np.float64)
@@ -88,7 +88,7 @@ def fhb():
     X32 = X.astype("<f4"); X32.tofile(os.path.join(D, stem + ".eeg"))
     names = [bv_name(n) for n in labels]
     write_vhdr(os.path.join(D, stem), nch, fs, names, ["n/a"] * nch, fmt="IEEE_FLOAT_32",
-               comment="dep1024c_conv.py fhb: figshare 14675415 iEEG_data.wave = HFB 70-170 Hz POWER ENVELOPE (not voltage), float32")
+               comment="convert_mmr_hfb.py fhb: figshare 14675415 iEEG_data.wave = HFB 70-170 Hz POWER ENVELOPE (not voltage), float32")
     back = np.fromfile(os.path.join(D, stem + ".eeg"), dtype="<f4").reshape(X.shape)
     rt = bool(np.array_equal(back, X32))
     raw = mne.io.read_raw_brainvision(os.path.join(D, stem + ".vhdr"), preload=True)
@@ -180,14 +180,14 @@ def fhb():
     wjson(os.path.join(OUT, "participants.json"), {"release_id": {"Description": "patient code in the figshare record (Stanford, Lyu et al. 2021 PNAS)"}})
     hrs = dur / 3600
     wjson(os.path.join(OUT, "dataset_description.json"), {
-        "Name": "MMR task HFB power envelopes, 1 patient (figshare 14675415) - private NEMAR copy, DERIVATIVE, band-power envelope not voltage, not counted as time series",
+        "Name": "MMR task high-frequency-band (HFB) power envelopes (derivative, not raw iEEG voltage)",
         "BIDSVersion": "1.10.0", "DatasetType": "derivative", "License": "CC-BY-4.0",
         "Authors": ["Claire Perry", "Josef Parvizi", "Pedro Pinheiro-Chagas"],
         "HowToAcknowledge": "Cite figshare doi:10.6084/m9.figshare.14675415.v2 (Perry, Parvizi, Pinheiro-Chagas 2021, CC BY 4.0) and Lyu et al. 2021 PNAS 118:e2100522118.",
         "ReferencesAndLinks": ["https://doi.org/10.6084/m9.figshare.14675415.v2", "https://doi.org/10.1073/pnas.2100522118"],
         "SourceDatasets": [{"DOI": "doi:10.6084/m9.figshare.14675415.v2", "URL": "https://figshare.com/articles/dataset/14675415"}],
         "GeneratedBy": [{"Name": "Authors' HFB pipeline (figshare 14675415 record text)", "Description": "notch, common average, Morlet 70-170 Hz power, log-ratio rescaling, average, 0.1-1 Hz band-pass; 500 Hz epochs"},
-                        {"Name": "dep1024c_conv.py", "Description": "wave -> BrainVision float32, trials back to back; tables as TSV. Code in code/."}]})
+                        {"Name": "convert_mmr_hfb.py", "Description": "wave -> BrainVision float32, trials back to back; tables as TSV. Code in code/."}]})
     open(os.path.join(OUT, "README"), "w").write(f"""# MMR task HFB power envelopes (figshare 14675415) - PRIVATE NEMAR COPY, DERIVATIVE, NOT VOLTAGE
 
 Private NEMAR copy of figshare record 14675415 (doi:10.6084/m9.figshare.14675415.v2); do not publish. The record is licensed
@@ -232,11 +232,11 @@ if __name__ == "__main__":
     fn = {"fhb": fhb}
     if MODE == "yqf":
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-        from dep1024c_yqf import yqf  # noqa: E402
+        from convert_yqf_helper import yqf  # noqa: E402
         fn["yqf"] = lambda: yqf(OUT, QD)
     recs, subs, hrs, src_ok, extra = fn[MODE]()
     os.makedirs(os.path.join(OUT, "code"), exist_ok=True)
-    for f in [os.path.abspath(__file__), f"{R}/harness/b3w3_common.py"] + ([f"{R}/harness/dep1024c_yqf.py"] if MODE == "yqf" else []):
+    for f in [os.path.abspath(__file__), f"{R}/harness/bids_common.py"] + ([f"{R}/harness/convert_yqf_helper.py"] if MODE == "yqf" else []):
         shutil.copy(f, os.path.join(OUT, "code", os.path.basename(f)))
     json.dump(recs, open(os.path.join(OUT, "code", "conversion_report.json"), "w"), indent=0, default=str)
     json.dump(QD, open(os.path.join(OUT, "code", "precision_report.json"), "w"), indent=0, default=str)

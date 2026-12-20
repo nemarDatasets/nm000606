@@ -43,3 +43,12 @@ Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas (2021). "iEEG_data". figshare
 ## At a glance
 
 - 1 participant(s); task(s): mmr (BIDS conversion; values stored as float32).
+
+## File Organization
+
+- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`: Top-level BIDS metadata, release notes, and official CC-BY-4.0 license.
+- `participants.tsv`, `participants.json`: Participant table (`sub-01`).
+- `sub-01/ieeg/`: Single continuous-concatenated BrainVision HFB power-envelope recording (`170` channels, `500 Hz`), sidecar JSON, `channels.tsv`, `events.tsv`, `electrodes.tsv`, and `coordsystem.json`.
+- `code/`: Conversion scripts (`convert_mmr_hfb.py`, `bids_common.py`, `convert_yqf_helper.py`), path documentation (`PATHS.md`), and conversion verification JSON reports.
+- `sourcedata/figshare-14675415/`: Non-identifying source metadata tables (`elinfo` TSV and `iEEG_data_fields.json`).
+- `derivatives/neuralreport/`: Automated quality-control summaries.
