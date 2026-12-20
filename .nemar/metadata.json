@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MMR task high-frequency-band (HFB) power envelopes (derivative, not raw iEEG voltage)",
-  "description": "This dataset provides high-frequency broadband (70-170 Hz) power envelopes derived from intracranial EEG recorded in one epilepsy patient at Stanford during a mental-state task (mmr). Participants judged math, autobiographical-memory and fact statements as true or false. It contains 226 trial epochs across 170 channels at 500 Hz, together with electrode MNI coordinates and anatomical labels. The data are a BIDS conversion of a figshare release and contain band-power envelopes, not raw voltage.",
-  "methods_description": "Authors' pipeline: notch filtering, common-average re-referencing, Morlet wavelet power at 70-170 Hz in 10 Hz steps, log-ratio rescaling to the whole recording, averaging across frequencies, and 0.1-1 Hz band-pass filtering. Epochs span -0.2 to 5.0 s around statement onset at 500 Hz. Values are stored as float32 in BrainVision format.",
+  "description": "This dataset provides high-frequency broadband (70-170 Hz) power envelopes derived from intracranial EEG recorded in one epilepsy patient performing the MMR task, which includes math, autobiographical-memory and fact statements with true/false responses. It contains 226 trial epochs across 170 channels sampled at 500 Hz, together with electrode MNI coordinates and anatomical labels. It is a BIDS conversion of a figshare record. The raw voltage recordings, MRI volume and surface meshes are withheld.",
+  "methods_description": "Authors' pipeline: notch filtering, common-average re-referencing, Morlet wavelet power at 70-170 Hz in 10 Hz steps, log-ratio rescaling to the whole recording, averaging across frequencies, then 0.1-1 Hz band-pass. Epochs span -0.2 to 5.0 s around statement onset at 500 Hz. Data were stored as float32 BrainVision files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,15 +23,13 @@
       "term": "high-frequency broadband power"
     },
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
-    },
-    {
       "term": "self-referential processing"
     },
     {
-      "term": "posteromedial cortex"
+      "term": "autobiographical memory"
+    },
+    {
+      "term": "mental arithmetic"
     },
     {
       "term": "Epilepsy",
@@ -80,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a60e2788edb88bb2e90c597db8b47d2b612b07f074b1b1f345fe1b41aa8f99cc"
+  "source_hash": "3c4c1776959e35a653f22fa03b0f1b906e63d6b65c4e95afdc078c39bbbab0b3"
 }
