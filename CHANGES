@@ -1,3 +1,6 @@
+1.0.7	2026-12-20
+  - Documented participant_id column in participants.json matching participants.tsv.
+
 1.0.6	2026-12-20
   - Replaced all remaining /work and cluster paths in code/ with <PATH_TO_DATA> placeholders.
   - Renamed conversion scripts neutrally (code/convert_mmr_hfb.py, code/convert_yqf_helper.py, code/bids_common.py), updated dataset_description.json GeneratedBy, code/README.md, and code/PATHS.md, and aligned hardcoded dataset Name.
