@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MMR task high-frequency-band (HFB) power envelopes (derivative, not raw iEEG voltage)",
-  "description": "This derivative dataset provides high-frequency broadband (70-170 Hz) power envelopes from intracranial EEG recorded in one epilepsy patient performing the MMR task. The task presented math, autobiographical-memory and fact statements with a true/false response. It contains 226 trial epochs across 170 channels at 500 Hz, converted to BIDS from a figshare deposit. The signals are normalized band-power envelopes, not raw voltage.",
-  "methods_description": "The authors' pipeline applied notch filtering, common-average re-referencing, and Morlet wavelet power estimation at 70-170 Hz in 10 Hz steps. Each sample was rescaled by the log ratio to the whole recording, averaged across frequencies, and band-pass filtered at 0.1-1 Hz. Epochs span -0.2 to 5.0 s around statement onset at 500 Hz.",
+  "description": "This dataset provides high-frequency broadband (70-170 Hz) power envelopes derived from intracranial EEG recorded in one epilepsy patient at Stanford during a mental-state task (mmr). Participants judged math, autobiographical-memory and fact statements as true or false. It contains 226 trial epochs across 170 channels at 500 Hz, together with electrode MNI coordinates and anatomical labels. The data are a BIDS conversion of a figshare release and contain band-power envelopes, not raw voltage.",
+  "methods_description": "Authors' pipeline: notch filtering, common-average re-referencing, Morlet wavelet power at 70-170 Hz in 10 Hz steps, log-ratio rescaling to the whole recording, averaging across frequencies, and 0.1-1 Hz band-pass filtering. Epochs span -0.2 to 5.0 s around statement onset at 500 Hz. Values are stored as float32 in BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -31,10 +31,12 @@
       "term": "self-referential processing"
     },
     {
-      "term": "autobiographical memory"
+      "term": "posteromedial cortex"
     },
     {
-      "term": "posteromedial cortex"
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -46,7 +48,7 @@
     {
       "identifier": "10.1073/pnas.2100522118",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000606",
@@ -78,5 +80,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d3d285c396d09e5d6c66900fd24221617252676a1f922cf26a6225746baacd09"
+  "source_hash": "a60e2788edb88bb2e90c597db8b47d2b612b07f074b1b1f345fe1b41aa8f99cc"
 }
