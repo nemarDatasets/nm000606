@@ -1,6 +1,6 @@
 # MMR task high-frequency-band (HFB) power envelopes (derivative, not raw iEEG voltage)
 
-NEMAR BIDS release of figshare record 14675415 (doi:10.6084/m9.figshare.14675415.v2). The record is licensed
+NEMAR BIDS release of the figshare record "iEEG_data" (doi:10.6084/m9.figshare.14675415.v2). The record is licensed
 CC BY 4.0 (Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas, 2021).
 
 ## What this is: a band-power ENVELOPE, not voltage
@@ -33,7 +33,7 @@ Stanford University Institutional Review Board; written informed consent (doi:10
 
 ## Citation and contact
 
-Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas. "MMR task high-frequency-band (HFB) power envelopes (derivative, not raw iEEG voltage)". https://figshare.com/articles/dataset/14675415.
+Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas (2021). "iEEG_data". figshare, version 2. https://doi.org/10.6084/m9.figshare.14675415.v2.
 
 ## Licence and ethics status (2026-12-02)
 
