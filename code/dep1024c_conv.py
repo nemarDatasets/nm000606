@@ -13,7 +13,7 @@ import glob, hashlib, json, os, re, shutil, struct, sys
 
 import numpy as np
 
-R = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005"
+R = "<PATH_TO_DATA>"
 W = f"{R}/work/dep1024c"
 sys.path.insert(0, f"{R}/harness")
 sys.path.insert(0, f"{R}/pylib_matio")

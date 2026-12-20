@@ -18,10 +18,10 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 import scipy.io as sio
 import mne
-sys.path.insert(0, "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005/harness")
+sys.path.insert(0, "<PATH_TO_DATA>/harness")
 from b3w3_common import wjson, wtsv, write_vhdr, bv_name  # noqa: E402
 
-R = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005"
+R = "<PATH_TO_DATA>"
 S = f"{R}/work/dep1024c/yqf-yqftv/src"
 COLS = ["name", "type", "units", "low_cutoff", "high_cutoff", "sampling_frequency", "reference", "group", "status", "status_description", "description"]
 TASK = "vstm"
