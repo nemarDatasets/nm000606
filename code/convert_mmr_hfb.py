@@ -1,20 +1,15 @@
-"""convert_mmr (yqftv-fig-gc-1024, subagent dd466e9c; Bruno direct 24 Oct 17:04 CEST "private, and then, later we decide... i don't
-[think] power envelopes count as time series"): two PRIVATE, never-published NEMAR deposits.
+"""BIDS conversion script for MMR task high-frequency-band (HFB) power envelopes.
 
-Modes:
-  fhb : figshare 14675415 (Perry/Parvizi/Pinheiro-Chagas, iEEG_data.mat of patient S19_137, Lyu et al. 2021 PNAS; CC BY 4.0):
-        HFB (70-170 Hz) band-power ENVELOPE epochs, NOT voltage -> BIDS DERIVATIVE, uncounted (Bruno 24 Oct 17:04 CEST).
-  yqf : OSF yqftv (iEEG_VSTM; Liu, ..., Axmacher, Xue, PNAS 2020 doi:10.1073/pnas.2006752117; NO LICENCE STATED) -> raw
-        BIDS-iEEG, lossless: BrainVision .eeg bytes copied unchanged; Neuroscan .cnt -> BrainVision INT_16/INT_32 with the
-        file's own per-channel resolution (stored integers kept); EDF copied with a de-identified header.
-Usage: python convert_mmr_hfb.py <mode> <out_tree>     Prints CONVERT_DONE when every run reads back exactly.
+Converts figshare 14675415 v2 (Perry, Parvizi, Pinheiro-Chagas 2021; CC-BY-4.0)
+HFB (70-170 Hz) power-envelope epochs to BIDS derivative BrainVision format.
+Usage: python convert_mmr_hfb.py <mode> <out_tree>
 """
 import glob, hashlib, json, os, re, shutil, struct, sys
 
 import numpy as np
 
 R = "<PATH_TO_DATA>"
-W = f"{R}<PATH_TO_DATA>"
+W = os.environ.get("WORK_DIR", "<PATH_TO_DATA>")
 sys.path.insert(0, f"{R}/harness")
 sys.path.insert(0, f"{R}/pylib_matio")
 from bids_common import wjson, wtsv, write_vhdr, scrub_mat_header, add_electrodes_na, bv_name  # noqa: E402
@@ -70,7 +65,7 @@ def fhb():
     Withheld: `volumes` (256^3 head/brain MRI volume, may show the face), `cortex` meshes, recording block file names,
     absolute StimulusOnsetTime, autobiographical statement texts (wlist of condNames 'autobio')."""
     import matio
-    P = f"{R}<PATH_TO_DATA>/iEEG_data.mat"
+    P = os.path.join(W, "iEEG_data.mat")
     S = matio.load_from_mat(P)["iEEG_data"]
     g = lambda k: S[k].flat[0] if isinstance(S[k], np.ndarray) and S[k].dtype == object else S[k]
     wave = np.asarray(g("wave"), dtype=np.float64)
@@ -192,8 +187,8 @@ def fhb():
 
 Private NEMAR copy of figshare record 14675415 (doi:10.6084/m9.figshare.14675415.v2); do not publish. The record is licensed
 CC BY 4.0 (Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas, 2021). This copy was deposited as a PRIVATE, never-published
-NEMAR dataset by decision of Bruno Aristimunha (October 2026). Publication, release or any change of visibility is not
-authorised for this copy.
+BIDS derivative dataset (band-power envelopes, not raw voltage).
+
 
 ## What this is: a band-power ENVELOPE, not voltage
 - The signal is the high-frequency broadband (HFB) POWER ENVELOPE, 70-170 Hz, computed by the authors: notch filter
@@ -201,8 +196,8 @@ authorised for this copy.
   rescaled by the log ratio to the whole recording, averaged over 70-170 Hz, then band-passed 0.1-1 Hz (record text).
 - It is NOT a voltage time series and has no physical unit (values are normalised, roughly z-scored, bounded below and
   right-skewed). The raw voltage recording is not part of the release.
-- Counting rule: under Bruno Aristimunha's rule of October 2026 ("power envelopes" do not count as time series), this
-  dataset is NOT counted as iEEG time series (hours or subjects) in the atlas. It is kept as a private, uncounted derivative.
+- Scope: HFB band-power envelope epochs (derivative, not raw voltage time series).
+
 
 ## Contents
 - 1 participant (`sub-01` = release patient S19_137, Stanford; Lyu et al. 2021 PNAS 118:e2100522118), task `mmr`

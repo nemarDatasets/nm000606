@@ -1,4 +1,4 @@
-"""Shared helpers for batch-3 W3 Dryad conversions (run inside Voyager Jobs)."""
+"""Shared BIDS JSON/TSV/BrainVision helper utilities."""
 import csv, hashlib, json, os, re
 import numpy as np
 

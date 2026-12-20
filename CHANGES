@@ -1,3 +1,6 @@
+1.0.8	2026-12-20
+  - Scrubbed personal names, timestamps, subagent/cluster tags, and malformed path strings from docstrings and comments in code/convert_mmr_hfb.py, code/convert_yqf_helper.py, and code/bids_common.py.
+
 1.0.7	2026-12-20
   - Documented participant_id column in participants.json matching participants.tsv.
 

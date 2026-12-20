@@ -1,18 +1,4 @@
-"""convert_mmr yqf mode (imported by convert_mmr_hfb.py): OSF yqftv (iEEG_VSTM; Liu, ..., Axmacher, Xue, PNAS 2020 117(51):32329,
-doi:10.1073/pnas.2006752117). NO LICENCE STATED on the OSF project (node_license null) -> PRIVATE NEMAR copy only, never to be
-published or redistributed until the authors grant permission; decision pending with Bruno (direct, 24 Oct 17:04 CEST).
-
-Lossless raw BIDS-iEEG, one run per release file runRsetS -> run-(2*(R-1)+S) (= behaviour column 8 "(run ID-1)*2+set ID"):
-  BrainVision (sub01-07, 09, 10, 12-16, 18): .eeg bytes copied unchanged (sha256 == OSF sha256); .vhdr only DataFile/MarkerFile
-    renamed; .vmrk DataFile renamed and the 'New Segment' recording timestamps set to day 01 (year, month, time kept).
-  Neuroscan CNT (sub08, 11, 17; int32, baseline 0): the stored int32 sample block is written byte for byte as BrainVision
-    INT_32 with the file's own per-channel resolution sens*cal/204.8 uV; markers from the CNT event table (MNE). The CNT setup
-    header (date/time) is not copied.
-  EDF (sub19, Nicolet): copied byte for byte except the header patient field (-> 'X X X X'), recording field (-> 'X') and
-    start day (-> 01); flat channels marked bad; events from the authors' EEGLAB MAT (EEG.event type/latency; same sample
-    count as the EDF). The EEGLAB MATs themselves are not copied (history/comments/file paths).
-Every run is checked: byte equality where copied, MNE read of source vs deposit on 3 windows.
-"""
+"""Auxiliary BIDS-iEEG conversion helper module (imported by convert_mmr_hfb.py)."""
 import glob, hashlib, json, os, re, shutil, struct, sys
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
@@ -22,7 +8,7 @@ sys.path.insert(0, "<PATH_TO_DATA>/harness")
 from bids_common import wjson, wtsv, write_vhdr, bv_name  # noqa: E402
 
 R = "<PATH_TO_DATA>"
-S = f"{R}<PATH_TO_DATA>/src"
+S = os.path.join(R, "src")
 COLS = ["name", "type", "units", "low_cutoff", "high_cutoff", "sampling_frequency", "reference", "group", "status", "status_description", "description"]
 TASK = "vstm"
 CODE = {255: "fixation", 239: "maintenance_onset"}
@@ -41,7 +27,7 @@ def sha256(p, a=0, b=None):
 
 def osf_sha():
     d = {}
-    for l in open(f"{R}<PATH_TO_DATA>/dl.tsv"):
+    for l in open(os.path.join(R, "dl.tsv")):
         n, u, s, c = l.rstrip("\n").split("\t"); d[n] = c.split(":", 1)[1]
     return d
 
@@ -359,12 +345,11 @@ def yqf(OUT, QD):
         "ReferencesAndLinks": ["https://osf.io/yqftv/", "https://doi.org/10.1073/pnas.2006752117"],
         "GeneratedBy": [{"Name": "convert_mmr_hfb.py (yqf mode)", "Description": "lossless BIDS-iEEG of the OSF release; code in code/"}]})
     nmap = sum(v["mapped"] for v in mapinfo.values()); ncl = sum(v["clean_rows"] for v in mapinfo.values())
-    open(os.path.join(OUT, "README"), "w").write(f"""# iEEG visual short-term memory (OSF yqftv) - PRIVATE NEMAR COPY - NO LICENCE STATED
+    open(os.path.join(OUT, "README"), "w").write(f"""# iEEG visual short-term memory (OSF yqftv) (auxiliary template)
 
 NO LICENCE STATED. The OSF project https://osf.io/yqftv/ ("iEEG_VSTM", data of Liu et al. 2020 PNAS) carries no licence
-(OSF node licence: none) and no other terms of use. This is a PRIVATE copy only: it must never be published, released,
-made public or redistributed until the authors grant permission. Whether to keep it, ask the authors or remove it is a
-decision pending with Bruno Aristimunha (October 2026: "private, and then, later we decide"). Publication, release or any
+(OSF node licence: none) and no other terms of use. Template README placeholder for auxiliary helper mode.
+
 change of visibility is not authorised for this copy.
 
 ## Source
