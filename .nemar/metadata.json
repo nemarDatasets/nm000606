@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MMR task high-frequency-band (HFB) power envelopes (derivative, not raw iEEG voltage)",
-  "description": "This dataset provides high-frequency broadband (70-170 Hz) power envelopes derived from intracranial EEG recorded in one epilepsy patient performing the MMR task, which includes math, autobiographical-memory and fact statements with true/false responses. It contains 226 trial epochs across 170 channels sampled at 500 Hz, together with electrode MNI coordinates and anatomical labels. It is a BIDS conversion of a figshare record. The raw voltage recordings, MRI volume and surface meshes are withheld.",
-  "methods_description": "Authors' pipeline: notch filtering, common-average re-referencing, Morlet wavelet power at 70-170 Hz in 10 Hz steps, log-ratio rescaling to the whole recording, averaging across frequencies, then 0.1-1 Hz band-pass. Epochs span -0.2 to 5.0 s around statement onset at 500 Hz. Data were stored as float32 BrainVision files.",
+  "description": "This dataset provides high-frequency broadband (70-170 Hz) power envelopes derived from intracranial EEG recorded in one epilepsy patient performing the MMR task, which presents math, autobiographical-memory and fact statements with a true/false response. It contains 226 trial epochs across 170 channels sampled at 500 Hz, with electrode MNI coordinates and anatomical labels. It is a BIDS conversion of a figshare release; the raw voltage recordings, MRI volume and surface meshes are withheld.",
+  "methods_description": "The authors computed the envelopes by notch filtering, common-average re-referencing, and Morlet wavelet power at 70-170 Hz in 10 Hz steps. Each sample was rescaled by the log ratio to the whole recording, averaged across frequencies, and band-passed at 0.1-1 Hz. Epochs span -0.2 to 5.0 s around statement onset at 500 Hz and were stored as float32 BrainVision data.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,16 +20,16 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "high-frequency broadband power"
+      "term": "high-frequency broadband"
+    },
+    {
+      "term": "power envelope"
     },
     {
       "term": "self-referential processing"
     },
     {
-      "term": "autobiographical memory"
-    },
-    {
-      "term": "mental arithmetic"
+      "term": "posteromedial cortex"
     },
     {
       "term": "Epilepsy",
@@ -78,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3c4c1776959e35a653f22fa03b0f1b906e63d6b65c4e95afdc078c39bbbab0b3"
+  "source_hash": "b7f0d7074c9ece2b154195f6f5b5307f3676f9e6b4a537577d367e2a058e51ba"
 }
