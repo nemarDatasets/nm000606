@@ -1,5 +1,6 @@
 1.0.9	2026-12-20
   - Removed private-copy and agent/path leakage from conversion templates and the BrainVision header comment; aligned generated SourceDatasets metadata with this release.
+  - 2026-12-21: Ethics wording in dataset_description.json and README corrected to the source paper (informed consent obtained prior to surgery; the paper does not say written).
 
 1.0.8	2026-12-20
   - Scrubbed personal names, timestamps, subagent/cluster tags, and malformed path strings from docstrings and comments in code/convert_mmr_hfb.py, code/convert_yqf_helper.py, and code/bids_common.py.
