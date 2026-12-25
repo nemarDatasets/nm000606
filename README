@@ -1,5 +1,7 @@
 # MMR task high-frequency-band (HFB) power envelopes (derivative, not raw iEEG voltage)
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 NEMAR BIDS release of the figshare record "iEEG_data" (doi:10.6084/m9.figshare.14675415.v2). The record is licensed
 CC BY 4.0 (Claire Perry, Josef Parvizi, Pedro Pinheiro-Chagas, 2021).
 
