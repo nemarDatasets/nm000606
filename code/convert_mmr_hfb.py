@@ -171,8 +171,8 @@ def fhb():
         "bad_trials_per_channel": {labels[i]: bt[i] for i in range(len(labels))}, "project_name": str(first(g("project_name"))),
         "withheld": ["volumes (256x256x256 MRI volume: may show the face)", "cortex (surface meshes)", "trialinfo.block (clinical recording file names)",
                      "trialinfo.StimulusOnsetTime (absolute clock)", "trialinfo.wlist of autobiographical trials", "trialinfo bad_inds_* sample lists", "trialinfo_all (per-channel copies of trialinfo)"]})
-    wtsv(os.path.join(OUT, "participants.tsv"), ["participant_id", "release_id"], [[sub, "S19_137"]])
-    wjson(os.path.join(OUT, "participants.json"), {"release_id": {"Description": "patient code in the figshare record (Stanford, Lyu et al. 2021 PNAS)"}})
+    wtsv(os.path.join(OUT, "participants.tsv"), ["participant_id"], [[sub]])
+    wjson(os.path.join(OUT, "participants.json"), {"participant_id": {"Description": "Unique participant identifier matching the BIDS sub-* directory."}})
     hrs = dur / 3600
     wjson(os.path.join(OUT, "dataset_description.json"), {
         "Name": "MMR task high-frequency-band (HFB) power envelopes (derivative, not raw iEEG voltage)",
@@ -200,7 +200,7 @@ It contains band-power envelopes rather than raw voltage.
 
 
 ## Contents
-- 1 participant (`sub-01` = release patient S19_137, Stanford; Lyu et al. 2021 PNAS 118:e2100522118), task `mmr`
+- 1 participant (`sub-01`, Stanford; Lyu et al. 2021 PNAS 118:e2100522118), task `mmr`
   (math, autobiographical-memory and fact statements, true/false response).
 - One run `acq-hfb`: {nt} trial epochs x {nch} channels x {ns} samples at {fs:g} Hz (epoch -0.2 to 5.0 s around the
   statement onset), written back to back ({hrs:.3f} h of epochs; discontinuous at every trial boundary). `events.tsv` gives

@@ -1,5 +1,5 @@
 {
   "iEEGCoordinateSystem": "Other",
   "iEEGCoordinateUnits": "mm",
-  "iEEGCoordinateSystemDescription": "MNI coordinates as released in iEEG_data.elinfo (MNI_coord_1..3); the exact MNI template is not stated in the release. Native/other coordinates of elinfo are in sourcedata/figshare-14675415/elinfo.tsv."
+  "iEEGCoordinateSystemDescription": "MNI coordinates as released in iEEG_data.elinfo (MNI_coord_1..3); the exact MNI template is not stated in the release. The other coordinate columns of elinfo are not included here."
 }

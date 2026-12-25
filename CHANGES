@@ -1,3 +1,9 @@
+1.0.10	2026-12-25
+  - README, the coordinate-system sidecar and code/README.md no longer point to files in sourcedata/, which is not part of this copy.
+  - EthicsApprovals and the README Ethics section now quote the associated paper word for word.
+  - Removed the source patient code from the README and the conversion script; added a Source section to the README.
+  - Corrected the dataset identifier in derivatives/neuralreport/.
+
 1.0.9	2026-12-20
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Removed private-copy and agent/path leakage from conversion templates and the BrainVision header comment; aligned generated SourceDatasets metadata with this release.

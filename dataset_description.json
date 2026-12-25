@@ -30,8 +30,8 @@
       "Description": "wave -> BrainVision float32, trials back to back; tables as TSV. Code in code/."
     }
   ],
-  "Version": "1.0.9",
+  "Version": "1.0.10",
   "EthicsApprovals": [
-    "Stanford University Institutional Review Board; informed consent for experiments obtained prior to surgery (doi:10.1073/pnas.2100522118, PMC8307613)."
+    "The Stanford institutional review board committee has approved the experiments described in this report. Informed consent for experiments was obtained prior to surgery and by the research team."
   ]
 }
