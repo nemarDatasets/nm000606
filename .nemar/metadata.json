@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MMR task high-frequency-band (HFB) power envelopes (derivative, not raw iEEG voltage)",
-  "description": "This dataset provides high-frequency broadband (70-170 Hz) power envelopes derived from intracranial EEG recorded in one epilepsy patient at Stanford during the MMR task. The task presented math, autobiographical-memory and fact statements with a true/false response. The data are 226 trial epochs across 170 channels, sampled at 500 Hz and spanning -0.2 to 5.0 s around statement onset. It is a BIDS conversion of a figshare release and contains normalized band-power envelopes, not raw voltage.",
-  "methods_description": "The authors' pipeline applied notch filtering, common-average re-referencing and Morlet wavelet power estimation at 70-170 Hz in 10 Hz steps. Each sample was rescaled by the log ratio to the whole recording, averaged across frequencies, and band-pass filtered at 0.1-1 Hz. Epochs of 2601 samples were converted to BrainVision float32 format, written back to back, with electrode MNI coordinates supplied.",
+  "description": "A BIDS derivative of intracranial EEG (iEEG) data from one epilepsy patient at Stanford performing the MMR task, in which the patient judged math, autobiographical-memory and fact statements as true or false. The signal is the high-frequency broadband (70-170 Hz) power envelope computed by the original authors, not raw voltage. It comprises 226 trial epochs across 170 channels at 500 Hz, with electrode locations in MNI coordinates.",
+  "methods_description": "The authors' pipeline applied notch filters, a common-average re-reference and Morlet wavelet power estimation at 70-170 Hz in 10 Hz steps. Each sample was rescaled by the log ratio to the whole recording, the result was averaged across frequencies, and then band-passed at 0.1-1 Hz. Epochs span -0.2 to 5.0 s around statement onset at 500 Hz and are stored as float32 in BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,19 +28,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
-      "term": "autobiographical memory"
-    },
-    {
-      "term": "mathematical cognition"
-    },
-    {
       "term": "self-referential processing"
     },
     {
-      "term": "epilepsy"
+      "term": "mental arithmetic"
     },
     {
-      "term": "posteromedial cortex"
+      "term": "autobiographical memory"
     }
   ],
   "related_identifiers": [
@@ -52,7 +46,7 @@
     {
       "identifier": "10.1073/pnas.2100522118",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000606",
@@ -84,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "6db12b3841187d61ab020c9fba6570f779ef01470114707a9775afc9288814fe"
+  "source_hash": "0ca1f9cf115655221a70805ce648af36a46711425e4d230e379c90d4b78dbc79"
 }
