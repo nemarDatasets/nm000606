@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MMR task high-frequency-band (HFB) power envelopes (derivative, not raw iEEG voltage)",
-  "description": "This dataset provides high-frequency broadband (70-170 Hz) power envelopes derived from intracranial EEG recorded in one epilepsy patient at Stanford during the MMR task. The task involved math, autobiographical-memory and fact statements with true/false responses. It contains 226 trial epochs across 170 channels at 500 Hz, with electrode positions in MNI coordinates. It is a BIDS conversion of a figshare record, and the raw voltage signal is not included.",
-  "methods_description": "Authors' pipeline: notch filtering, common-average re-referencing, Morlet wavelet power at 70-170 Hz in 10 Hz steps, log-ratio rescaling to the whole recording, averaging across frequencies, then 0.1-1 Hz band-pass. Epochs span -0.2 to 5.0 s around statement onset at 500 Hz and are stored as BrainVision float32 files.",
+  "description": "This derivative dataset provides high-frequency broadband (70-170 Hz) power envelopes from intracranial EEG recorded in one epilepsy patient at Stanford during the MMR task. In the task, the participant judged math, autobiographical-memory and fact statements as true or false. It contains 226 trial epochs across 170 channels at 500 Hz, with electrode MNI coordinates and anatomical labels. It is a BIDS conversion of a figshare record, and raw voltage data are not included.",
+  "methods_description": "The authors' pipeline applied notch filtering, common-average re-referencing and Morlet wavelet power estimation at 70-170 Hz in 10 Hz steps. Each sample was rescaled by the log ratio to the whole recording, averaged across frequencies, and band-pass filtered at 0.1-1 Hz. Epochs span -0.2 to 5.0 s around statement onset at 500 Hz and were stored as BrainVision float32 files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,7 +23,9 @@
       "term": "high-frequency broadband power"
     },
     {
-      "term": "electrocorticography"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "autobiographical memory"
@@ -32,7 +34,7 @@
       "term": "mental arithmetic"
     },
     {
-      "term": "posteromedial cortex"
+      "term": "self-referential processing"
     }
   ],
   "related_identifiers": [
@@ -63,7 +65,7 @@
     "ieeg"
   ],
   "sizes": [
-    "381 MB (3 files)"
+    "381 MB (2 files)"
   ],
   "formats": [
     ".eeg",
@@ -76,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7b19107bcbd03f171c252951a0c655161168090e9ba29b2bf84ddacea5a0fd85"
+  "source_hash": "780b4eb774e7ac6205b9261344ce5b9d0e0d58960a9f2a6afa7a75670b74b7f2"
 }
